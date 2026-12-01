@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPV Micro | Cables Prysmian EHC para Elevadores y Escaleras Eléctricas</title>
+<meta name="description" content="Distribución de cables viajero, de compensación y de control Prysmian EHC para elevadores y escaleras eléctricas en México. Cotiza con CPV Micro.">
+<style>
+  :root{
+    --azul:#163666;
+    --azul-oscuro:#0f2547;
+    --azul-claro:#24508f;
+    --gris:#6b7280;
+    --gris-claro:#f2f4f7;
+    --gris-borde:#d9dee6;
+    --negro:#111318;
+    --blanco:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    color:var(--negro);
+    background:var(--blanco);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{text-decoration:none;color:inherit;}
+  .contenedor{width:100%;max-width:1180px;margin:0 auto;padding:0 24px;}
+  .btn{
+    display:inline-block;
+    background:var(--azul);
+    color:var(--blanco);
+    padding:15px 32px;
+    border-radius:6px;
+    font-weight:700;
+    font-size:15px;
+    letter-spacing:.4px;
+    border:2px solid var(--azul);
+    transition:all .25s ease;
+    cursor:pointer;
+    text-align:center;
+  }
+  .btn:hover{background:var(--azul-oscuro);border-color:var(--azul-oscuro);transform:translateY(-2px);}
+  .btn-borde{background:transparent;color:var(--azul);}
+  .btn-borde:hover{background:var(--azul);color:var(--blanco);}
+  .btn-claro{background:var(--blanco);color:var(--azul);border-color:var(--blanco);}
+  .btn-claro:hover{background:var(--gris-claro);border-color:var(--gris-claro);color:var(--azul-oscuro);}
+  .etiqueta{
+    display:inline-block;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:2.4px;
+    text-transform:uppercase;
+    color:var(--azul);
+    background:rgba(22,54,102,.08);
+    padding:7px 16px;
+    border-radius:40px;
+    margin-bottom:18px;
+  }
+  h1,h2,h3{line-height:1.2;color:var(--azul);font-weight:800;}
+  h2{font-size:38px;margin-bottom:18px;}
+  .subtitulo{font-size:17px;color:var(--gris);max-width:700px;}
+
+  /* HEADER */
+  header{
+    background:var(--blanco);
+    border-bottom:1px solid var(--gris-borde);
+    position:sticky;
+    top:0;
+    z-index:100;
+    box-shadow:0 2px 14px rgba(17,19,24,.06);
+  }
+  .barra-sup{background:var(--azul);color:var(--blanco);font-size:13px;}
+  .barra-sup .contenedor{
+    display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;
+    gap:6px;padding-top:8px;padding-bottom:8px;
+  }
+  .barra-sup a{color:var(--blanco);font-weight:600;}
+  .barra-sup a:hover{text-decoration:underline;}
+  .barra-sup .contactos{display:flex;flex-wrap:wrap;gap:20px;}
+  .nav{
+    display:flex;justify-content:space-between;align-items:center;
+    padding-top:14px;padding-bottom:14px;
+  }
+  .logo img{height:52px;width:auto;}
+  .menu{display:flex;gap:30px;align-items:center;}
+  .menu a{font-size:15px;font-weight:600;color:var(--negro);transition:color .2s;}
+  .menu a:hover{color:var(--azul);}
+  .menu .btn{padding:11px 24px;font-size:14px;}
+  @media(max-width:860px){
+    .menu{display:none;}
+    .barra-sup .contactos{gap:12px;font-size:12px;}
+  }
+
+  /* HERO */
+  .hero{
+    background:linear-gradient(135deg,var(--azul) 0%,var(--azul-oscuro) 100%);
+    color:var(--blanco);
+    padding:84px 0 90px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-140px;top:-140px;
+    width:480px;height:480px;border-radius:50%;
+    background:rgba(255,255,255,.05);
+  }
+  .hero::before{
+    content:"";position:absolute;left:-100px;bottom:-160px;
+    width:360px;height:360px;border-radius:50%;
+    background:rgba(255,255,255,.04);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;
+    position:relative;z-index:2;
+  }
+  .hero h1{color:var(--blanco);font-size:46px;margin-bottom:22px;}
+  .hero p{color:#d3dcea;font-size:18px;margin-bottom:32px;max-width:540px;}
+  .hero .etiqueta{background:rgba(255,255,255,.12);color:#cfdcf0;}
+  .hero-acciones{display:flex;flex-wrap:wrap;gap:16px;}
+  .hero-panel{
+    background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;
+    padding:32px;
+    backdrop-filter:blur(4px);
+  }
+  .hero-panel h3{color:var(--blanco);font-size:20px;margin-bottom:20px;}
+  .hero-panel ul{list-style:none;}
+  .hero-panel li{
+    display:flex;gap:12px;align-items:flex-start;
+    padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1);
+    color:#dbe4f0;font-size:15px;
+  }
+  .hero-panel li:last-child{border-bottom:none;}
+  .tick{
+    flex:0 0 20px;height:20px;border-radius:50%;
+    background:var(--blanco);color:var(--azul);
+    font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;
+    margin-top:2px;
+  }
+  @media(max-width:900px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero h1{font-size:34px;}
+  }
+
+  /* TIRA DE CONFIANZA */
+  .tira-confianza{background:var(--gris-claro);padding:26px 0;border-bottom:1px solid var(--gris-borde);}
+  .tira-confianza .contenedor{
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;
+    text-align:center;
+  }
+  .tira-confianza .item{flex:1 1 160px;}
+  .tira-confianza .num{font-size:26px;font-weight:800;color:var(--azul);display:block;}
+  .tira-confianza .txt{font-size:13px;color:var(--gris);font-weight:600;letter-spacing:.4px;}
+
+  /* SECCIONES */
+  section.bloque{padding:88px 0;}
+  .cabecera-seccion{max-width:760px;margin-bottom:52px;}
+  .cabecera-seccion.centrada{margin-left:auto;margin-right:auto;text-align:center;}
+
+  /* PRODUCTOS */
+  .grid-productos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .tarjeta-prod{
+    border:1px solid var(--gris-borde);
+    border-radius:12px;
+    padding:34px 28px;
+    background:var(--blanco);
+    transition:all .28s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  .tarjeta-prod::before{
+    content:"";position:absolute;top:0;left:0;width:100%;height:5px;
+    background:var(--azul);transform:scaleX(0);transform-origin:left;transition:transform .3s ease;
+  }
+  .tarjeta-prod:hover{box-shadow:0 18px 44px rgba(22,54,102,.14);transform:translateY(-6px);border-color:var(--azul-claro);}
+  .tarjeta-prod:hover::before{transform:scaleX(1);}
+  .icono-prod{
+    width:56px;height:56px;border-radius:10px;
+    background:var(--azul);color:var(--blanco);
+    display:flex;align-items:center;justify-content:center;
+    font-size:24px;font-weight:800;margin-bottom:22px;
+  }
+  .tarjeta-prod h3{font-size:21px;margin-bottom:12px;}
+  .tarjeta-prod p{font-size:15px;color:var(--gris);margin-bottom:18px;}
+  .tarjeta-prod ul{list-style:none;font-size:14px;color:var(--negro);}
+  .tarjeta-prod ul li{padding:6px 0 6px 22px;position:relative;}
+  .tarjeta-prod ul li::before{
+    content:"";position:absolute;left:0;top:14px;
+    width:8px;height:8px;background:var(--azul);border-radius:2px;
+  }
+  @media(max-width:900px){.grid-productos{grid-template-columns:1fr;}}
+
+  /* VENTAJAS */
+  .ventajas{background:var(--azul);color:var(--blanco);}
+  .ventajas h2{color:var(--blanco);}
+  .ventajas .subtitulo{color:#c8d5e8;}
+  .ventajas .etiqueta{background:rgba(255,255,255,.14);color:#d5e0f0;}
+  .grid-ventajas{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px;}
+  .vent{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:28px 24px;}
+  .vent .nu{font-size:14px;font-weight:800;color:#a9c0e0;letter-spacing:1px;margin-bottom:12px;}
+  .vent h4{color:var(--blanco);font-size:17px;margin-bottom:10px;}
+  .vent p{font-size:14px;color:#c8d5e8;}
+  @media(max-width:900px){.grid-ventajas{grid-template-columns:1fr 1fr;}}
+  @media(max-width:560px){.grid-ventajas{grid-template-columns:1fr;}}
+
+  /* APLICACIONES */
+  .grid-aplic{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;}
+  .aplic{
+    display:flex;gap:22px;
+    border:1px solid var(--gris-borde);
+    border-radius:12px;padding:30px;
+    background:var(--blanco);
+  }
+  .aplic .num{
+    flex:0 0 54px;height:54px;border-radius:10px;
+    background:var(--gris-claro);color:var(--azul);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:20px;
+  }
+  .aplic h4{font-size:18px;color:var(--azul);margin-bottom:8px;}
+  .aplic p{font-size:14px;color:var(--gris);}
+  @media(max-width:760px){.grid-aplic{grid-template-columns:1fr;}}
+
+  /* ESPECIFICACIONES / TABLA */
+  .tabla-envoltura{overflow-x:auto;margin-top:40px;border:1px solid var(--gris-borde);border-radius:10px;}
+  table{width:100%;border-collapse:collapse;font-size:14px;min-width:640px;}
+  thead th{
+    background:var(--azul);color:var(--blanco);
+    text-align:left;padding:15px 18px;font-weight:700;font-size:13px;
+    letter-spacing:.6px;text-transform:uppercase;
+  }
+  tbody td{padding:14px 18px;border-bottom:1px solid var(--gris-borde);color:var(--negro);}
+  tbody tr:nth-child(even){background:var(--gris-claro);}
+  tbody tr:last-child td{border-bottom:none;}
+
+  /* FORMULARIO */
+  .seccion-form{background:var(--gris-claro);}
+  .form-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start;}
+  .form-info h2{font-size:34px;}
+  .form-info p{color:var(--gris);font-size:16px;margin-bottom:28px;}
+  .dato-contacto{
+    display:flex;gap:14px;align-items:flex-start;
+    padding:14px 0;border-bottom:1px solid var(--gris-borde);
+  }
+  .dato-contacto:last-child{border-bottom:none;}
+  .dato-contacto .ic{
+    flex:0 0 40px;height:40px;border-radius:8px;
+    background:var(--azul);color:var(--blanco);
+    display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;
+  }
+  .dato-contacto strong{display:block;font-size:13px;color:var(--azul);text-transform:uppercase;letter-spacing:.6px;}
+  .dato-contacto span{font-size:14px;color:var(--negro);}
+  .dato-contacto a{color:var(--negro);font-weight:600;}
+  .dato-contacto a:hover{color:var(--azul);}
+  form.cotizacion{
+    background:var(--blanco);
+    border:1px solid var(--gris-borde);
+    border-radius:14px;
+    padding:38px;
+    box-shadow:0 14px 40px rgba(17,19,24,.06);
+  }
+  form.cotizacion h3{font-size:22px;margin-bottom:8px;}
+  form.cotizacion .nota{font-size:13px;color:var(--gris);margin-bottom:24px;}
+  .campo{margin-bottom:18px;}
+  .campo label{display:block;font-size:13px;font-weight:700;color:var(--azul);margin-bottom:6px;letter-spacing:.3px;}
+  .campo input,.campo select,.campo textarea{
+    width:100%;padding:12px 14px;border:1px solid var(--gris-borde);
+    border-radius:6px;font-size:14px;font-family:inherit;color:var(--negro);
+    background:var(--blanco);transition:border-color .2s,box-shadow .2s;
+  }
+  .campo input:focus,.campo select:focus,.campo textarea:focus{
+    outline:none;border-color:var(--azul);box-shadow:0 0 0 3px rgba(22,54,102,.12);
+  }
+  .fila-doble{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  form.cotizacion .btn{width:100%;margin-top:8px;}
+  .aviso{font-size:12px;color:var(--gris);margin-top:14px;text-align:center;}
+  @media(max-width:900px){.form-grid{grid-template-columns:1fr;} .fila-doble{grid-template-columns:1fr;}}
+
+  /* CTA FINAL */
+  .cta-final{
+    background:linear-gradient(135deg,var(--azul-oscuro),var(--azul));
+    color:var(--blanco);text-align:center;padding:80px 0;
+  }
+  .cta-final h2{color:var(--blanco);font-size:36px;margin-bottom:16px;}
+  .cta-final p{color:#c8d5e8;font-size:17px;max-width:620px;margin:0 auto 34px;}
+  .cta-final .hero-acciones{justify-content:center;}
+
+  /* FOOTER */
+  footer{background:var(--negro);color:#b8bfcc;padding:64px 0 0;font-size:14px;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:40px;padding-bottom:48px;}
+  footer h4{color:var(--blanco);font-size:14px;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:18px;}
+  footer .logo-pie{background:var(--blanco);display:inline-block;padding:10px 14px;border-radius:8px;margin-bottom:18px;}
+  footer .logo-pie img{height:40px;width:auto;}
+  footer p{font-size:13.5px;color:#b8bfcc;margin-bottom:10px;}
+  footer ul{list-style:none;}
+  footer ul li{margin-bottom:9px;font-size:13.5px;}
+  footer ul li a:hover{color:var(--blanco);}
+  footer .contacto-linea{display:flex;gap:10px;margin-bottom:10px;font-size:13.5px;}
+  footer .contacto-linea strong{color:var(--blanco);font-weight:600;}
+  footer .contacto-linea a{color:#b8bfcc;}
+  footer .contacto-linea a:hover{color:var(--blanco);}
+  .pie-final{
+    border-top:1px solid rgba(255,255,255,.1);
+    padding:22px 0;
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
+    font-size:12.5px;color:#8e97a6;
+  }
+  .pie-final a{color:#8e97a6;}
+  .pie-final a:hover{color:var(--blanco);}
+  @media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="barra-sup">
+    <div class="contenedor">
+      <span>Distribuidor autorizado de cables Prysmian EHC en México</span>
+      <div class="contactos">
+        <a href="https://wa.me/523336162912" target="_blank" rel="noopener">WhatsApp / GDL: +52 33 3616 2912</a>
+        <a href="mailto:ventas@cpvmicro.com">ventas@cpvmicro.com</a>
+      </div>
+    </div>
+  </div>
+  <div class="contenedor">
+    <nav class="nav">
+      <a class="logo" href="https://www.cpvmicro.com" target="_blank" rel="noopener" aria-label="CPV Micro">
+        <img src="../../assets/images/logo-cpv.png" alt="CPV Micro">
+      </a>
+      <div class="menu">
+        <a href="#productos">Productos</a>
+        <a href="#ventajas">Por qué CPV Micro</a>
+        <a href="#aplicaciones">Aplicaciones</a>
+        <a href="#especificaciones">Especificaciones</a>
+        <a href="#contacto" class="btn">Solicitar cotización</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="contenedor">
+    <div class="hero-grid">
+      <div>
+        <span class="etiqueta">Prysmian EHC · Elevadores y escaleras eléctricas</span>
+        <h1>Cables viajero, de compensación y de control para sistemas de elevación</h1>
+        <p>Suministramos cables Prysmian EHC de alta flexibilidad y desempeño continuo para elevadores y escaleras eléctricas. Inventario local, asesoría técnica y entrega en toda la República Mexicana.</p>
+        <div class="hero-acciones">
+          <a href="#contacto" class="btn btn-claro">Cotizar ahora</a>
+          <a href="https://wa.me/523336162912" target="_blank" rel="noopener" class="btn btn-borde" style="color:#ffffff;border-color:#ffffff;">WhatsApp directo</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <h3>Lo que garantiza nuestro suministro</h3>
+        <ul>
+          <li><span class="tick">&#10003;</span><span>Cabos Prysmian EHC originales con trazabilidad completa.</span></li>
+          <li><span class="tick">&#10003;</span><span>Cables viajero diseñados para millones de ciclos de flexión.</span></li>
+          <li><span class="tick">&#10003;</span><span>Compensación y control para maniobra, seguridad y señalización.</span></li>
+          <li><span class="tick">&#10003;</span><span>Asesoría en selección de calibre y configuración de hilos.</span></li>
+          <li><span class="tick">&#10003;</span><span>Entregas en Guadalajara, CDMX, León y Monterrey.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="tira-confianza">
+  <div class="contenedor">
+    <div class="item"><span class="num">+15 años</span><span class="txt">De experiencia en el sector</span></div>
+    <div class="item"><span class="num">4 sedes</span><span class="txt">Cobertura nacional</span></div>
+    <div class="item"><span class="num">100%</span><span class="txt">Producto original Prysmian</span></div>
+    <div class="item"><span class="num">24-48 h</span><span class="txt">Respuesta a cotizaciones</span></div>
+  </div>
+</div>
+
+<section class="bloque" id="productos">
+  <div class="contenedor">
+    <div class="cabecera-seccion centrada">
+      <span class="etiqueta">Línea de productos</span>
+      <h2>Cables Prysmian EHC para cada punto de la instalación</h2>
+      <p class="subtitulo" style="margin:0 auto;">Tres familias de cable diseñadas para soportar la operación continua, la flexión extrema y los entornos exigentes de elevadores y escaleras eléctricas.</p>
+    </div>
+    <div class="grid-productos">
+      <div class="tarjeta-prod">
+        <div class="icono-prod">01</div>
+        <h3>Cable viajero</h3>
+        <p>Diseñado para acompañar el movimiento continuo de la cabina sin fallas por fatiga del conductor.</p>
+        <ul>
+          <li>Alta resistencia a la flexión cíclica</li>
+          <li>Conductores de cobre finamente trenzado</li>
+          <li>Chaquetas resistentes a la abrasión</li>
+          <li>Compatible con maniobra y control</li>
+        </ul>
+      </div>
+      <div class="tarjeta-prod">
+        <div class="icono-prod">02</div>
+        <h3>Cable de compensación</h3>
+        <p>Diseñado para la transmisión de carga y movimiento en el sistema de tracción y contrapeso.</p>
+        <ul>
+          <li>Construcción mecánicamente robusta</li>
+          <li>Estabilidad dimensional en operación</li>
+          <li>Resistencia al desgaste por polea</li>
+          <li>Comportamiento uniforme a lo largo del tiempo</li>
+        </ul>
+      </div>
+      <div class="tarjeta-prod">
+        <div class="icono-prod">03</div>
+        <h3>Cable de control</h3>
+        <p>Para señalización, seguridad, sensores y circuitos de maniobra del equipo de elevación.</p>
+        <ul>
+          <li>Multiplicidad de hilos y calibres</li>
+          <li>Apantallamiento disponible</li>
+          <li>Identificación clara de conductores</li>
+          <li>Instalación flexible en ductos y charolas</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloque ventajas" id="ventajas">
+  <div class="contenedor">
+    <div class="cabecera-seccion">
+      <span class="etiqueta">Por qué CPV Micro</span>
+      <h2>Un proveedor que entiende la exigencia del sector de elevación</h2>
+      <p class="subtitulo">No solo vendemos cable: acompañamos la especificación, la disponibilidad y el tiempo de entrega de tu proyecto.</p>
+    </div>
+    <div class="grid-ventajas">
+      <div class="vent">
+        <div class="nu">01</div>
+        <h4>Producto original</h4>
+        <p>Cables Prysmian EHC con garantía de fábrica y trazabilidad de lote en cada entrega.</p>
+      </div>
+      <div class="vent">
+        <div class="nu">02</div>
+        <h4>Asesoría técnica</h4>
+        <p>Te ayudamos a definir configuración de conductores, calibre y tipo de chaqueta según tu equipo.</p>
+      </div>
+      <div class="vent">
+        <div class="nu">03</div>
+        <h4>Disponibilidad</h4>
+        <p>Inventario y logística para atender mantenimientos correctivos y proyectos nuevos.</p>
+      </div>
+      <div class="vent">
+        <div class="nu">04</div>
+        <h4>Cobertura nacional</h4>
+        <p>Presencia comercial en Guadalajara, CDMX, León y Monterrey con envíos a todo el país.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="aplicaciones">
+  <div class="contenedor">
+    <div class="cabecera-seccion centrada">
+      <span class="etiqueta">Aplicaciones</span>
+      <h2>Donde nuestros cables hacen la diferencia</h2>
+    </div>
+    <div class="grid-aplic">
+      <div class="aplic">
+        <div class="num">A</div>
+        <div>
+          <h4>Elevadores de pasajeros</h4>
+          <p>Suministro de cable viajero y de control para cabinas de uso residencial, comercial y corporativo con alta frecuencia de operación.</p>
+        </div>
+      </div>
+      <div class="aplic">
+        <div class="num">B</div>
+        <div>
+          <h4>Elevadores de carga</h4>
+          <p>Soluciones reforzadas para montacargas y equipos industriales donde la exigencia mecánica es mayor.</p>
+        </div>
+      </div>
+      <div class="aplic">
+        <div class="num">C</div>
+        <div>
+          <h4>Escaleras eléctricas</h4>
+          <p>Cables de control y maniobra para sistemas de transporte continuo en plazas, aeropuertos y centros comerciales.</p>
+        </div>
+      </div>
+      <div class="aplic">
+        <div class="num">D</div>
+        <div>
+          <h4>Mantenimiento y refacciones</h4>
+          <p>Reposición de cable viajero y de compensación en servicios de modernización y mantenimiento preventivo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" id="especificaciones" style="background:var(--gris-claro);">
+  <div class="contenedor">
+    <div class="cabecera-seccion">
+      <span class="etiqueta">Especificaciones generales</span>
+      <h2>Configuraciones disponibles bajo pedido</h2>
+      <p class="subtitulo">Las siguientes son referencias de familia. La configuración final se define según la ficha técnica del equipo y el fabricante del elevador.</p>
+    </div>
+    <div class="tabla-envoltura">
+      <table>
+        <thead>
+          <tr>
+            <th>Tipo de cable</th>
+            <th>Función principal</th>
+            <th>Conductores</th>
+            <th>Uso típico</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cable viajero</td>
+            <td>Alimentación y control de cabina</td>
+            <td>Multiconductor de cobre trenzado</td>
+            <td>Maniobra, iluminación, señalización</td>
+          </tr>
+          <tr>
+            <td>Cable de compensación</td>
+            <td>Transmisión de carga y tracción</td>
+            <td>Construcción reforzada</td>
+            <td>Sistema de contrapeso y poleas</td>
+          </tr>
+          <tr>
+            <td>Cable de control</td>
+            <td>Señal y seguridad</td>
+            <td>Multiconductor, opción apantallada</td>
+            <td>Sensores, límites, botonera</td>
+          </tr>
+          <tr>
+            <td>Chaquetas</td>
+            <td>Protección mecánica</td>
+            <td>PVC / compuestos especiales</td>
+            <td>Ambientes con abrasión y flexión</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="bloque seccion-form" id="contacto">
+  <div class="contenedor">
+    <div class="form-grid">
+      <div class="form-info">
+        <span class="etiqueta">Contacto comercial</span>
+        <h2>Cotiza tu cable Prysmian EHC hoy mismo</h2>
+        <p>Cuéntanos el tipo de equipo, la longitud requerida y la configuración de conductores. Un especialista te responde con precio y disponibilidad.</p>
+
+        <div class="dato-contacto">
+          <div class="ic">OF</div>
+          <div>
+            <strong>Oficina Principal</strong>
+            <span>Av. La Paz 2030A, Col. Americana, Guadalajara, Jalisco</span>
+          </div>
+        </div>
+        <div class="dato-contacto">
+          <div class="ic">@</div>
+          <div>
+            <strong>Correo corporativo</strong>
+            <a href="mailto:ventas@cpvmicro.com">ventas@cpvmicro.com</a>
+          </div>
+        </div>
+        <div class="dato-contacto">
+          <div class="ic">WA</div>
+          <div>
+            <strong>WhatsApp / GDL</strong>
+            <a href="https://wa.me/523336162912" target="_blank" rel="noopener">+52 33 3616 2912</a>
+          </div>
+        </div>
+        <div class="dato-contacto">
+          <div class="ic">CD</div>
+          <div>
+            <strong>Teléfono CDMX</strong>
+            <a href="tel:+525552600598">55 5260 0598</a>
+          </div>
+        </div>
+        <div class="dato-contacto">
+          <div class="ic">LE</div>
+          <div>
+            <strong>Teléfono León</strong>
+            <a href="tel:+524771521472">47 7152 1472</a>
+          </div>
+        </div>
+        <div class="dato-contacto">
+          <div class="ic">MT</div>
+          <div>
+            <strong>Teléfono Monterrey</strong>
+            <a href="tel:+528147382092">81 4738 2092</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="cotizacion" action="mailto:ventas@cpvmicro.com" method="post" enctype="text/plain">
+        <h3>Solicitar cotización</h3>
+        <p class="nota">Respuesta en horario laboral de lunes a viernes.</p>
+
+        <div class="fila-doble">
+          <div class="campo">
+            <label for="nombre">Nombre completo *</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="campo">
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="empresa" placeholder="Nombre de la empresa">
+          </div>
+        </div>
+
+        <div class="fila-doble">
+          <div class="campo">
+            <label for="correo">Correo electrónico *</label>
+            <input type="email" id="correo" name="correo" placeholder="correo@empresa.com" required>
+          </div>
+          <div class="campo">
+            <label for="telefono">Teléfono / WhatsApp *</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="33
