@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Switches Industriales Hirschmann | Redes OT para Automatización y Piso de Planta - CPV Micro</title>
+<meta name="description" content="Switches industriales Hirschmann para redes OT en automatización y piso de planta. Equipo confiable, protocolos industriales y soporte experto. CPV Micro, distribución especializada en México.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#163666;--navy2:#0e2548;--gray:#f4f6f9;--gray2:#e2e6ec;--txt:#1c2330;--mut:#5b6577;--w:#fff;--black:#0b0f18}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--txt);background:var(--w);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3{line-height:1.18;color:var(--navy2)}
+h2{font-size:2rem;letter-spacing:-.5px}
+.sec{padding:72px 0}
+.sec.grey{background:var(--gray)}
+.eyebrow{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--navy);background:#e7edf7;padding:6px 14px;border-radius:30px;margin-bottom:14px}
+.btn{display:inline-block;font-weight:700;font-size:.96rem;padding:15px 30px;border-radius:6px;transition:.22s;cursor:pointer;border:0;text-align:center}
+.btn-p{background:var(--navy);color:#fff;box-shadow:0 8px 22px rgba(22,54,102,.28)}
+.btn-p:hover{background:#0e2548;transform:translateY(-2px)}
+.btn-o{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+.btn-o:hover{background:var(--navy);color:#fff}
+.btn-w{background:#fff;color:var(--navy)}
+.btn-w:hover{background:var(--gray2)}
+.lead{font-size:1.06rem;color:var(--mut);max-width:680px}
+/* HEADER */
+header{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--gray2);box-shadow:0 2px 12px rgba(11,15,24,.05)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav img{height:42px;width:auto}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:.93rem;font-weight:600;color:var(--navy2)}
+.nav ul a:hover{color:var(--navy);text-decoration:underline}
+.nav-cta{display:flex;align-items:center;gap:14px}
+.nav-tel{font-weight:700;color:var(--navy);font-size:.95rem;white-space:nowrap}
+.nav-cta .btn{padding:11px 22px;font-size:.88rem}
+.burger{display:none;background:none;border:0;font-size:1.7rem;color:var(--navy);cursor:pointer}
+/* HERO */
+.hero{background:linear-gradient(120deg,var(--navy2) 0%,var(--navy) 55%,#1d4a86 100%);color:#fff;position:relative;overflow:hidden;padding:84px 0 90px}
+.hero:after{content:"";position:absolute;right:-140px;top:-140px;width:520px;height:520px;border-radius:50%;background:rgba(255,255,255,.055)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:.76rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:7px 15px;border-radius:30px;margin-bottom:20px}
+.hero h1{color:#fff;font-size:2.85rem;letter-spacing:-1.2px;margin-bottom:18px}
+.hero h1 span{color:#8fb8ef}
+.hero p{color:#d3dced;font-size:1.08rem;max-width:560px;margin-bottom:30px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+.hero-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;font-size:.93rem;color:#cfdaee}
+.hero-list li{padding-left:24px;position:relative}
+.hero-list li:before{content:"✓";position:absolute;left:0;color:#8fb8ef;font-weight:700}
+.hero-card{background:#fff;border-radius:12px;padding:28px;color:var(--txt);box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.hero-card h3{font-size:1.15rem;margin-bottom:6px}
+.hero-card p{color:var(--mut);font-size:.9rem;margin-bottom:18px}
+.fld{margin-bottom:13px}
+.fld label{display:block;font-size:.78rem;font-weight:700;color:var(--navy2);margin-bottom:5px;text-transform:uppercase;letter-spacing:.6px}
+.fld input,.fld select,.fld textarea{width:100%;padding:12px 14px;border:1.5px solid var(--gray2);border-radius:6px;font-size:.94rem;font-family:inherit;color:var(--txt);background:#fbfcfe}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--navy);background:#fff}
+.hero-card .btn{width:100%;margin-top:6px}
+.form-note{font-size:.75rem;color:var(--mut);margin-top:11px;line-height:1.45}
+/* STATS */
+.stats{background:var(--black);color:#fff;padding:34px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stats b{display:block;font-size:1.9rem;color:#fff;letter-spacing:-1px}
+.stats span{font-size:.82rem;color:#9aa6b8;text-transform:uppercase;letter-spacing:1px}
+/* GRID */
+.head{text-align:center;max-width:760px;margin:0 auto 46px}
+.head p{margin:14px auto 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--gray2);border-radius:10px;padding:28px;transition:.22s}
+.card:hover{border-color:var(--navy);box-shadow:0 14px 34px rgba(22,54,102,.13);transform:translateY(-3px)}
+.ico{width:50px;height:50px;border-radius:9px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.35rem;font-weight:700;margin-bottom:16px}
+.card h3{font-size:1.1rem;margin-bottom:9px}
+.card p{color:var(--mut);font-size:.93rem}
+.card ul{list-style:none;margin-top:14px;font-size:.88rem;color:var(--mut)}
+.card ul li{padding-left:18px;position:relative;margin-bottom:6px}
+.card ul li:before{content:"›";position:absolute;left:0;color:var(--navy);font-weight:700}
+/* SPLIT */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.dark{background:var(--navy2);color:#d5deee}
+.dark h2{color:#fff}
+.dark .lead{color:#b6c4da}
+.dark .eyebrow{background:rgba(255,255,255,.1);color:#8fb8ef}
+.chk{list-style:none;margin-top:24px}
+.chk li{padding-left:32px;position:relative;margin-bottom:14px;font-size:.97rem}
+.chk li:before{content:"✓";position:absolute;left:0;top:-1px;width:21px;height:21px;border-radius:50%;background:#8fb8ef;color:var(--navy2);font-size:.76rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.panel{background:#fff;border-radius:12px;padding:30px;box-shadow:0 18px 44px rgba(0,0,0,.12);color:var(--txt)}
+.panel h3{font-size:1.1rem;margin-bottom:16px}
+.row{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px dashed var(--gray2);font-size:.9rem}
+.row:last-child{border:0}
+.row b{color:var(--navy)}
+/* SECTORES */
+.tags{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+.tags a{background:#fff;border:1.5px solid var(--gray2);border-radius:30px;padding:10px 20px;font-size:.89rem;font-weight:600;color:var(--navy2);transition:.2s}
+.tags a:hover{border-color:var(--navy);background:var(--navy);color:#fff}
+/* TIMELINE */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;counter-reset:s}
+.step{position:relative;padding-top:52px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:1.02rem;margin-bottom:7px}
+.step p{font-size:.9rem;color:var(--mut)}
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+details{background:#fff;border:1px solid var(--gray2);border-radius:8px;margin-bottom:12px;padding:0}
+details[open]{border-color:var(--navy)}
+summary{cursor:pointer;font-weight:700;font-size:.98rem;padding:17px 20px;color:var(--navy2);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:1.25rem;color:var(--navy);font-weight:700}
+details[open] summary:after{content:"–"}
+details p{padding:0 20px 18px;font-size:.93rem;color:var(--mut)}
+/* CTA FINAL */
+.cta{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:66px 0;text-align:center}
+.cta h2{color:#fff;margin-bottom:14px}
+.cta p{color:#c9d6ea;max-width:640px;margin:0 auto 28px}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+/* FOOTER */
+footer{background:var(--black);color:#a9b4c4;padding:58px 0 0;font-size:.9rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;padding-bottom:38px}
+.fgrid img{height:40px;background:#fff;padding:6px 10px;border-radius:6px;margin-bottom:16px}
+.fgrid h4{color:#fff;font-size:.95rem;margin-bottom:15px;letter-spacing:.4px}
+.fgrid ul{list-style:none}
+.fgrid li{margin-bottom:9px;line-height:1.5}
+.fgrid a:hover{color:#8fb8ef}
+.fbot{border-top:1px solid #1e2735;padding:20px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;color:#7c8798}
+/* WHATS */
+.wa{position:fixed;right:20px;bottom:20px;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;box-shadow:0 10px 26px rgba(37,211,102,.45);z-index:70}
+/* RESP */
+@media(max-width:980px){
+.hero .wrap,.split{grid-template-columns:1fr}
+.grid3,.stats .wrap,.steps{grid-template-columns:repeat(2,1fr)}
+.fgrid{grid-template-columns:1fr 1fr}
+.nav ul{display:none}
+.burger{display:block}
+.nav-tel{display:none}
+}
+@media(max-width:600px){
+.sec{padding:52px 0}
+h2{font-size:1.55rem}
+.hero h1{font-size:2rem}
+.hero-list,.grid3,.grid2,.stats .wrap,.steps,.fgrid{grid-template-columns:1fr}
+.hero-btns .btn,.cta-btns .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<img src="hero.jpg" alt="Imagen de campaña" style="width:100%;height:auto;display:block;">
+<header>
+  <div class="wrap nav">
+    <a href="https://www.cpvmicro.com" target="_blank" rel="noopener"><img src="../../assets/images/logo-cpv.png" alt="CPV Micro"></a>
+    <ul>
+      <li><a href="#soluciones">Soluciones</a></li>
+      <li><a href="#ot">Redes OT</a></li>
+      <li><a href="#sectores">Sectores</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+    </ul>
+    <div class="nav-cta">
+      <span class="nav-tel">WhatsApp: +52 33 3616 2912</span>
+      <a class="btn btn-p" href="#contacto">Cotizar switches</a>
+      <button class="burger" aria-label="Menú">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Distribuidor especializado Hirschmann · CPV Micro</span>
+      <h1>Switches industriales <span>Hirschmann</span> para redes OT que no se pueden caer</h1>
+      <p>Conectividad confiable para automatización, piso de planta y campo. Selección experta, tiempos de entrega reales y soporte técnico en México para redes industriales críticas.</p>
+      <div class="hero-btns">
+        <a class="btn btn-w" href="#contacto">Solicitar cotización</a>
+        <a class="btn btn-o" style="color:#fff;border-color:#8fb8ef" href="https://wa.me/523336162912" target="_blank" rel="noopener">WhatsApp directo</a>
+      </div>
+      <ul class="hero-list">
+        <li>Switches gestionados y no gestionados</li>
+        <li>Capas 2/3 · Ethernet/IP · PROFINET</li>
+        <li>Hardware con diseño para ambiente severo</li>
+        <li>Asesoría de arquitectura y migración</li>
+        <li>Inventario y refacciones críticas</li>
+        <li>Instalación y configuración asistida</li>
+      </ul>
+    </div>
+    <div class="hero-card" id="contacto">
+      <h3>Cotiza tu red OT hoy</h3>
+      <p>Respuesta de un ingeniero en menos de 24 horas hábiles.</p>
+      <form action="mailto:ventas@cpvmicro.com" method="post" enctype="text/plain">
+        <div class="fld"><label>Nombre</label><input type="text" name="nombre" placeholder="Nombre y apellido" required></div>
+        <div class="fld"><label>Empresa</label><input type="text" name="empresa" placeholder="Nombre de la empresa" required></div>
+        <div class="fld"><label>Correo corporativo</label><input type="email" name="correo" placeholder="nombre@empresa.com" required></div>
+        <div class="fld"><label>WhatsApp / Teléfono</label><input type="tel" name="telefono" placeholder="+52 33 0000 0000" required></div>
+        <div class="fld"><label>Necesidad</label>
+          <select name="necesidad">
+            <option>Selección de switches para piso de planta</option>
+            <option>Segmentación y arquitectura OT</option>
+            <option>Renovación de red industrial</option>
+            <option>Refacciones y respaldo</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <button class="btn btn-p" type="submit">Enviar solicitud</button>
+        <p class="form-note">También puedes escribir a <b>ventas@cpvmicro.com</b> o llamar al <b>+52 33 3616 2912</b>. Oficina Principal: Av. La Paz 2030A, Col. Americana, Guadalajara, Jalisco.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div><b>+18 años</b><span>En automatización</span></div>
+    <div><b>4 sedes</b><span>Guadalajara · CDMX · León · Monterrey</span></div>
+    <div><b>24 h</b><span>Respuesta técnica</span></div>
+    <div><b>100%</b><span>Enfocado en redes OT</span></div>
+  </div>
+</section>
+
+<section class="sec" id="soluciones">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Soluciones</span>
+      <h2>Switches Hirschmann para cada nivel de tu red industrial</h2>
+      <p class="lead">Desde el nivel de planta hasta el backbone de celda. Seleccionamos el modelo correcto según topología, ambiente, protocolos y presupuesto.</p>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <div class="ico">01</div>
+        <h3>Acceso en piso de planta</h3>
+        <p>Switches rail DIN con grado industrial para conectar PLC, HMI, variadores y sensores con Ethernet confiable.</p>
+        <ul>
+          <li>Montaje en riel DIN, 24 V DC</li>
+          <li>Gestión web y diagnóstico</li>
+          <li>Vibración, temperatura y EMC</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ico">02</div>
+        <h3>Backbone y anillo redundante</h3>
+        <p>Switches gestionados capa 2/3 con redundancia por anillo y enlace failover para mantener la producción en marcha.</p>
+        <ul>
+          <li>Anillo redundante &lt;50 ms</li>
+          <li>Enlaces de fibra óptica</li>
+          <li>QoS y priorización de tráfico</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ico">03</div>
+        <h3>Segmentación y ciberseguridad OT</h3>
+        <p>Cumple con redes segmentadas y control de acceso entre niveles IT/OT según buenas prácticas de seguridad industrial.</p>
+        <ul>
+          <li>VLAN, ACL y 802.1X</li>
+          <li>Port security y autenticación</li>
+          <li>Registro y auditoría de eventos</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ico">04</div>
+        <h3>Switches PoE industriales</h3>
+        <p>Alimenta cámaras IP, teléfonos y dispositivos de campo sin cableado adicional en zonas difíciles.</p>
+        <ul>
+          <li>PoE / PoE+ rail DIN</li>
+          <li>Presupuesto de potencia</li>
+          <li>Ideal para inspección y seguridad</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ico">05</div>
+        <h3>Fibra y largas distancias</h3>
+        <p>Soluciones con fibra multimodo y monomodo para recorridos extensos y ambientes con interferencia electromagnética.</p>
+        <ul>
+          <li>SFP y SFP+ intercambiables</li>
+          <li>Media converters</li>
+          <li>Múltiples distancias</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ico">06</div>
+        <h3>Repuestos y ciclo de vida</h3>
+        <p>Alternativas compatibles y gestión de obsolescencia para extender la vida útil de tu instalación sin paros.</p>
+        <ul>
+          <li>Disponibilidad de refacciones</li>
+          <li>Migración planificada</li>
+          <li>Inventario de respaldo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="ot">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Por qué Hirschmann</span>
+      <h2>Redes OT diseñadas para el ritmo real de la producción</h2>
+      <p class="lead">En piso de planta no hay margen para reinicios ni para “ver después” los problemas. Los switches Hirschmann están pensados para operación continua, diagnósticos claros y vida útil extendida en ambiente industrial.</p>
+      <ul class="chk">
+        <li>Hardware robusto con certificaciones para ambiente industrial severo.</li>
+        <li>Protocolos de automatización: PROFINET, EtherNet/IP, Modbus TCP.</li>
+        <li>Redundancia que evita reconexiones lentas y pérdida de datos de proceso.</li>
+        <li>Gestión centralizada y visibilidad del estado de la red desde una sola consola.</li>
+        <li>Compatibilidad con arquitecturas IT/OT y segmentación por zonas.</li>
+      </ul>
+      <a class="btn btn-w" href="#contacto">Quiero una recomendación de arquitectura</a>
+    </div>
+    <div class="panel">
+      <h3>La cuenta que nadie quiere hacer</h3>
+      <div class="row"><span>Paro de línea por falla de red</span><b>Uso</b></div>
+      <div class="row"><span>Reinicios no planificados</span><b>Uso</b></div>
+      <div class="row"><span>Diagnóstico sin visibilidad</span><b>Uso</b></div>
+      <div class="row"><span>Refacciones sin existencias</span><b>Uso</b></div>
+      <p style="font-size:.9rem;color:var(--mut);margin-top:16px">Cada minuto de paro suma producción perdida, penalizaciones y horas extra. Un switch industrial correctamente elegido es la inversión más barata del año. Nuestros ingenieros te ayudan a dimensionarlo bien desde el inicio.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec grey" id="sectores">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Sectores</span>
+      <h2>Experiencia en entornos industriales exigentes</h2>
+      <p class="lead">Atendemos plantas, integradores y proyectos de modernización en los principales corredores industriales de México.</p>
+    </div>
+    <div class="tags">
+      <a href="#contacto">Automotriz y autopartes</a>
+      <a href="#contacto">Alimentos y bebidas</a>
+      <a href="#contacto">Farmacéutico</a>
+      <a href="#contacto">Plásticos e inyección</a>
+      <a href="#contacto">Aceite, gas y energía</a>
+      <a href="#contacto">Agua y tratamiento</a>
+      <a href="#contacto">Metales y manufactura</a>
+      <a href="#contacto">Logística y almacenes</a>
+      <a href="#contacto">Integradores y OEM</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="proceso">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Proceso</span>
+      <h2>De la consulta a la red operando en 4 pasos</h2>
+      <p class="lead">Un proceso claro, sin letras chiquitas, con acompañamiento de principio a fin.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Diagnóstico</h3><p>Revisamos tu arquitectura actual, equipos conectados, distancias y requisitos de redundancia.</p></div>
+      <div class="step"><h3>Selección</h3><p>Definimos modelo, número de puertos, PoE, fibra y gestión según necesidad real y presupuesto.</p></div>
+      <div class="step"><h3>Suministro</h3><p>Cotización formal, tiempos de entrega confirmados y opciones de inventario de respaldo.</p></div>
+      <div class="step"><h3>Puesta en marcha</h3><p>Apoyo en configuración, pruebas de redundancia y documentación de la red.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec grey" id="faq">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que más nos preguntan antes de cotizar</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>¿Qué debo considerar para elegir un switch industrial?</summary><p>Ambiente (temperatura, humedad, vibración), número y tipo de puertos, necesidad de gestión, redundancia, protocolos de tu PLC y distancia entre nodos. Con eso definimos el modelo correcto.</p></details>
+      <details><summary>¿Gestionado o no gestionado?</summary><p>Si tu red crece, requiere segmentación o diagnóstico, conviene un switch gestionado. En nodos simples con pocos dispositivos, un no gestionado reduce costo y complejidad.</p></details>
+      <details><summary>¿Puedo integrar mis equipos actuales?</summary><p>Sí. Evaluamos la compatibilidad con tus PLC, HMI y marcas existentes antes de proponer el reemplazo o la ampliación.</p></details>
+      <details><summary>¿Tienen refacciones y respaldo?</summary><p>Gestionamos alternativas equivalentes y planes de respaldo para reducir el riesgo de paro por falta de equipo.</p></details>
+      <details><summary>¿Cómo cotizan y en cuánto tiempo entregan?</summary><p>Cotización formal por correo con tiempos confirmados según modelo y disponibilidad de fábrica o inventario.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Tu red OT merece un experto del otro lado</h2>
+    <p>Cuéntanos qué tienes hoy en piso de planta y te proponemos una arquitectura clara, con equipo Hirschmann y sin sobredimensionar.</p>
+    <div class="cta-btns">
+      <a class="btn btn-w" href="mailto:ventas@cpvmicro.com">Escribir a ventas@cpvmicro.com</a>
+      <a class="btn btn-o" style="color:#fff;border-color:#8fb8ef" href="https://wa.me/523336162912" target="_blank" rel="noopener">WhatsApp +52 33 3616 2912</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a href="https://www.cpvmicro.com" target="_blank" rel="noopener"><img src="../../assets/images/logo-cpv.png" alt="CPV Micro"></a>
+        <p>CPV Micro Industrial. Switches industriales Hirschmann y soluciones de conectividad para redes OT de automatización y piso de planta.</p>
+        <p style="margin-top:12px"><a href="https://www.cpvmicro.com" target="_blank" rel="noopener">www.cpvmicro.com</a></p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>Oficina Principal:<br>Av. La Paz 2030A, Col. Americana,<br>Guadalajara, Jalisco</li>
+          <li><a href="mailto:ventas@cpvmicro.com">ventas@cpvmicro.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>WhatsApp y teléfonos</h4>
+        <ul>
+          <li>WhatsApp / Guadalajara:<br><a href="tel:+523336162912">+52 33 3616 2912</a></li>
+          <li>México (CDMX):<br><a href="tel:5552600598">55 5260 0598</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Más sedes</h4>
+        <ul>
+          <li>León:<br><a href="tel:4771521472">47 7152 1472</a></li>
+          <li>Monterrey:<br><a href="tel:8147382092">81 4738 2092</a></li>
+          <li><a href="https://www.cpvmicro.com" target="_blank" rel="noopener">Sitio oficial</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2024 CPV Micro Industrial. Todos los derechos reservados.</span>
+      <span>Switches industriales Hirschmann · Redes OT · Automatización</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/523336162912" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+</body>
+</html>
