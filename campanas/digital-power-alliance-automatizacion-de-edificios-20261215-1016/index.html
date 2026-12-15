@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Power Alliance | Automatización de Edificios Inteligentes: HVAC, Iluminación y Gestión Energética IoT</title>
+<meta name="description" content="Automatización de edificios inteligentes con Digital Power Alliance: control de HVAC, iluminación y gestión energética IoT para empresas, gestores de edificios y consultoras.">
+<meta property="og:title" content="Digital Power Alliance | Edificios Inteligentes y Gestión Energética IoT">
+<meta property="og:description" content="Automatización integral de HVAC, iluminación y gestión energética con IoT. Reduce consumo hasta un 30% y optimiza tus edificios.">
+<meta property="og:url" content="https://digitalpoweralliance.org">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#1b1d1f;
+  --ink2:#2c3034;
+  --grey:#6b7178;
+  --line:#e2e4e7;
+  --soft:#f5f6f7;
+  --white:#ffffff;
+  --accent:#3c4146;
+  --accent-dark:#141618;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.btn{display:inline-block;background:var(--accent-dark);color:#fff;padding:14px 30px;border-radius:4px;font-weight:600;font-size:.97rem;letter-spacing:.2px;border:2px solid var(--accent-dark);transition:.25s;cursor:pointer}
+.btn:hover{background:#fff;color:var(--accent-dark)}
+.btn-light{background:#fff;color:var(--accent-dark);border-color:#fff}
+.btn-light:hover{background:var(--accent-dark);color:#fff;border-color:#fff}
+section{padding:78px 0}
+h2{font-size:2rem;line-height:1.25;letter-spacing:-.5px;margin-bottom:14px;color:var(--ink)}
+.lead{color:var(--grey);font-size:1.05rem;max-width:720px}
+.center{text-align:center}
+.center .lead{margin:0 auto}
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:1.02rem;letter-spacing:.3px;color:var(--ink)}
+.brand img{height:44px;width:auto;border-radius:3px}
+.navlinks{display:flex;gap:30px;align-items:center}
+.navlinks a{font-size:.92rem;font-weight:500;color:var(--ink2)}
+.navlinks a:hover{color:var(--grey)}
+.navlinks .btn{padding:10px 22px;font-size:.88rem}
+.hero{background:linear-gradient(120deg,#141618 0%,#2c3034 55%,#3c4146 100%);color:#fff;padding:96px 0 92px;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:2.85rem;line-height:1.14;letter-spacing:-1.2px;margin-bottom:22px;font-weight:700}
+.hero h1 span{color:#9aa0a6}
+.hero p{color:#c8ccd0;font-size:1.12rem;margin-bottom:34px;max-width:580px}
+.hero .btns{display:flex;gap:16px;flex-wrap:wrap}
+.hero .btn{background:#fff;color:#141618;border-color:#fff}
+.hero .btn:hover{background:transparent;color:#fff}
+.hero .btn.ghost{background:transparent;color:#fff;border-color:#6b7178}
+.hero .btn.ghost:hover{border-color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px;border-top:1px solid rgba(255,255,255,.16);padding-top:30px;max-width:620px}
+.kpi b{display:block;font-size:1.85rem;letter-spacing:-.8px}
+.kpi span{font-size:.83rem;color:#9aa0a6;text-transform:uppercase;letter-spacing:1px}
+.panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:28px}
+.panel h3{font-size:.8rem;text-transform:uppercase;letter-spacing:1.6px;color:#9aa0a6;margin-bottom:18px}
+.panel ul{list-style:none;display:grid;gap:13px}
+.panel li{display:flex;gap:11px;font-size:.96rem;color:#e4e6e8}
+.panel li:before{content:"◆";color:#9aa0a6;font-size:.72rem;margin-top:5px}
+.strip{background:var(--soft);padding:36px 0;border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 46px;align-items:center}
+.strip span{font-size:.83rem;letter-spacing:1.2px;text-transform:uppercase;color:var(--grey);font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px}
+.card{border:1px solid var(--line);border-radius:6px;padding:34px 28px;background:#fff;transition:.25s}
+.card:hover{border-color:var(--accent);box-shadow:0 14px 36px -22px rgba(0,0,0,.35)}
+.card .ico{width:46px;height:46px;border-radius:5px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;font-weight:700;margin-bottom:20px}
+.card h3{font-size:1.16rem;margin-bottom:12px}
+.card p{color:var(--grey);font-size:.95rem}
+.card ul{list-style:none;margin-top:16px;display:grid;gap:8px}
+.card li{font-size:.89rem;color:var(--ink2);padding-left:18px;position:relative}
+.card li:before{content:"—";position:absolute;left:0;color:var(--grey)}
+.dark{background:var(--ink);color:#fff}
+.dark h2{color:#fff}
+.dark .lead{color:#a8adb3}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px;counter-reset:s}
+.step{border-top:2px solid #3c4146;padding-top:22px}
+.step:before{counter-increment:s;content:"0" counter(s);display:block;font-size:.78rem;letter-spacing:2px;color:#9aa0a6;margin-bottom:10px;font-weight:700}
+.step h4{font-size:1.04rem;margin-bottom:9px}
+.step p{font-size:.9rem;color:#a8adb3}
+.sector{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px}
+.sector div{border:1px solid var(--line);border-radius:6px;padding:26px 26px 26px 28px;background:var(--soft)}
+.sector h4{font-size:1.02rem;margin-bottom:8px;color:var(--ink)}
+.sector p{font-size:.92rem;color:var(--grey)}
+.roi{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.roi div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:28px;text-align:center}
+.roi b{display:block;font-size:2.2rem;color:var(--ink);letter-spacing:-1px}
+.roi span{font-size:.87rem;color:var(--grey)}
+.formsec{background:var(--soft)}
+.fbox{display:grid;grid-template-columns:1fr 1.1fr;gap:52px;align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:8px;padding:34px}
+.field{margin-bottom:18px}
+label{display:block;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--ink2);margin-bottom:7px}
+input,textarea,select{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:4px;font-family:inherit;font-size:.95rem;color:var(--ink);background:#fff}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(60,65,70,.12)}
+textarea{resize:vertical;min-height:96px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.note{font-size:.78rem;color:var(--grey);margin-top:14px}
+.contactinfo li{list-style:none;margin-bottom:16px;font-size:.97rem;color:var(--grey)}
+.contactinfo li b{display:block;color:var(--ink);font-size:.82rem;text-transform:uppercase;letter-spacing:.9px;margin-bottom:3px}
+.contactinfo a{color:var(--ink);font-weight:600}
+.faq{max-width:840px;margin:44px auto 0}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.01rem;list-style:none;display:flex;justify-content:space-between;gap:18px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--grey);font-weight:400;font-size:1.3rem;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--grey);font-size:.94rem;margin-top:12px;max-width:760px}
+.cta{background:var(--accent-dark);color:#fff;text-align:center;padding:74px 0}
+.cta h2{color:#fff}
+.cta p{color:#c8ccd0;max-width:640px;margin:0 auto 30px}
+footer{background:#0f1112;color:#9aa0a6;padding:60px 0 26px;font-size:.9rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;padding-bottom:38px;border-bottom:1px solid #23262a}
+footer h5{color:#fff;font-size:.82rem;text-transform:uppercase;letter-spacing:1.3px;margin-bottom:16px}
+footer a{color:#c8ccd0}
+footer a:hover{color:#fff}
+footer ul{list-style:none;display:grid;gap:10px;font-size:.9rem}
+.fbrand{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.fbrand img{height:40px;border-radius:3px}
+.fbrand b{color:#fff;font-size:1rem;letter-spacing:.3px}
+.support{margin-top:26px;font-size:.72rem;color:#6b7178;line-height:1.5}
+.legal{padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.78rem;color:#6b7178}
+@media(max-width:960px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .hero h1{font-size:2.2rem}
+  .grid3,.steps,.roi,.sector,.fbox,.fgrid{grid-template-columns:1fr}
+  .steps,.roi{grid-template-columns:repeat(2,1fr)}
+  .navlinks{display:none}
+  section{padding:58px 0}
+  h2{font-size:1.6rem}
+}
+</style>
+</head>
+<body>
+<img src="hero.jpg" alt="Imagen de campaña" style="width:100%;height:auto;display:block;">
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="https://digitalpoweralliance.org">
+      <img src="../../assets/images/logo-dpa.jpg" alt="Digital Power Alliance">
+      <span>Digital Power Alliance</span>
+    </a>
+    <nav class="navlinks">
+      <a href="#soluciones">Soluciones</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#sectores">Sectores</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" href="#contacto">Solicitar diagnóstico</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Automatiza tu edificio.<br>Controla HVAC, iluminación y <span>energía con IoT</span>.</h1>
+      <p>Digital Power Alliance diseña e implanta sistemas de automatización para edificios inteligentes: climatización, iluminación y gestión energética conectados en una sola plataforma, con datos en tiempo real y ahorro medible.</p>
+      <div class="btns">
+        <a class="btn" href="#contacto">Solicitar diagnóstico gratuito</a>
+        <a class="btn ghost" href="#soluciones">Ver soluciones</a>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><b>-30%</b><span>Consumo energético</span></div>
+        <div class="kpi"><b>24/7</b><span>Monitorización</span></div>
+        <div class="kpi"><b>1</b><span>Plataforma única</span></div>
+      </div>
+    </div>
+    <aside class="panel">
+      <h3>Capacidades platform</h3>
+      <ul>
+        <li>Control dinámico de HVAC y free-cooling</li>
+        <li>Iluminación DALI, presencia y regulación</li>
+        <li>Sensórica IoT, medidores y submedición</li>
+        <li>Integración BMS, APIs y protocolos abiertos</li>
+        <li>Panel de KPI energéticos y alertas</li>
+        <li>Informes de certificación y sostenibilidad</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span>Edificios de oficinas</span>
+    <span>Retail y cadenas</span>
+    <span>Hotelería</span>
+    <span>Salud</span>
+    <span>Logística e industrial</span>
+    <span>Smart campus</span>
+  </div>
+</div>
+
+<section id="soluciones">
+  <div class="wrap">
+    <h2 class="center">Tres capas, un edificio inteligente</h2>
+    <p class="lead center">Integramos la climatización, la iluminación y la gestión energética en una arquitectura abierta, escalable y segura. Sin sustituir lo que ya funciona: conectándolo.</p>
+    <div class="grid3">
+      <article class="card">
+        <div class="ico">H</div>
+        <h3>Automatización HVAC</h3>
+        <p>Confort estable y consumo mínimo mediante control predictivo y secuencias de eficiencia adaptadas a tu edificio.</p>
+        <ul>
+          <li>Control de plantas y UTAs</li>
+          <li>Scheduling y setpoints dinámicos</li>
+          <li>Free-cooling y recuperación de calor</li>
+          <li>Calidad de aire y ventilación bajo demanda</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="ico">L</div>
+        <h3>Iluminación inteligente</h3>
+        <p>Regulación precisa por presencia, luz natural y horarios, con infraestructura DALI o wireless según el proyecto.</p>
+        <ul>
+          <li>Escenas y zonificación por planta</li>
+          <li>Control de persianas y sombreado</li>
+          <li>Sensores de ocupación y lux</li>
+          <li>Integración con seguridad y accesos</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="ico">E</div>
+        <h3>Gestión energética IoT</h3>
+        <p>Submedición por carga, KPIs en tiempo real y detección de anomalías para decidir con datos, no con intuiciones.</p>
+        <ul>
+          <li>Medición eléctrica y térmica</li>
+          <li>Alertas y mantenimiento predictivo</li>
+          <li>Cuadros de mando y reporting</li>
+          <li>Base para certificaciones ESG</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="proceso" class="dark">
+  <div class="wrap">
+    <h2>Un proceso claro, de la auditoría al ahorro</h2>
+    <p class="lead">Trabajamos con un método probado en edificios en funcionamiento: medimos, priorizamos, ejecutamos y verificamos.</p>
+    <div class="steps">
+      <div class="step">
+        <h4>Auditoría técnica</h4>
+        <p>Análisis de instalaciones, consumos, equipos existentes y puntos de mejora con impacto real.</p>
+      </div>
+      <div class="step">
+        <h4>Diseño de arquitectura</h4>
+        <p>Definición del sistema, protocolos, sensórica y plan de integración sin interrumpir la operación.</p>
+      </div>
+      <div class="step">
+        <h4>Implantación y puesta en marcha</h4>
+        <p>Instalación, programación de secuencias, integración y validación de cada subsistema.</p>
+      </div>
+      <div class="step">
+        <h4>Optimización continua</h4>
+        <p>Monitorización 24/7, ajustes finos y reporting periódico del ahorro conseguido.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sectores">
+  <div class="wrap">
+    <h2>Soluciones adaptadas a cada tipo de edificio</h2>
+    <p class="lead">Cada tipología tiene su propia lógica operativa. Ajustamos la automatización a tus horarios, cargas y objetivos.</p>
+    <div class="sector">
+      <div><h4>Oficinas y sedes corporativas</h4><p>Confort por zona, control de ocupación y cumplimiento de objetivos de sostenibilidad con datos auditables.</p></div>
+      <div><h4>Retail y cadenas comerciales</h4><p>Gestión centralizada de tiendas, iluminación por horario comercial y consumo por punto de venta.</p></div>
+      <div><h4>Hoteles y hospitalidad</h4><p>Control de habitaciones, climatización ocupada/libre y reducción de consumos en zonas comunes.</p></div>
+      <div><h4>Logística e industria</h4><p>Ventilación dimensionada, iluminación de nave y submedición por proceso para detectar excesos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--soft)">
+  <div class="wrap center">
+    <h2>Resultados que se pueden medir</h2>
+    <p class="lead">Indicadores de referencia tras la implantación de una solución completa de automatización y gestión energética.</p>
+    <div class="roi">
+      <div><b>-30%</b><span>Reducción del consumo energético</span></div>
+      <div><b>-25%</b><span>Horas de mantenimiento reactivo</span></div>
+      <div><b>+30%</b><span>Visibilidad sobre cargas críticas</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="formsec">
+  <div class="wrap">
+    <h2>Solicita tu diagnóstico sin compromiso</h2>
+    <p class="lead" style="margin-bottom:44px">Cuéntanos cómo es tu edificio y te proponemos un plan de automatización con estimación de ahorro y alcance técnico.</p>
+    <div class="fbox">
+      <div>
+        <ul class="contactinfo">
+          <li><b>Organización</b>Digital Power Alliance</li>
+          <li><b>Sitio web</b><a href="https://digitalpoweralliance.org">www.digitalpoweralliance.org</a></li>
+          <li><b>Correo</b><a href="mailto:alliance@digitalpoweralliance.org">alliance@digitalpoweralliance.org</a></li>
+        </ul>
+        <p class="note">Respondemos en menos de 48 horas laborables. Tu información se usa únicamente para preparar la propuesta técnica.</p>
+      </div>
+      <form action="mailto:alliance@digitalpoweralliance.org" method="post" enctype="text/plain">
+        <div class="row2">
+          <div class="field"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" placeholder="Nombre y apellidos" required></div>
+          <div class="field"><label for="empresa">Empresa</label><input id="empresa" name="empresa" type="text" placeholder="Organización" required></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="email">Correo corporativo</label><input id="email" name="email" type="email" placeholder="nombre@empresa.com" required></div>
+          <div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" placeholder="+34 600 000 000"></div>
+        </div>
+        <div class="field">
+          <label for="interes">Interés principal</label>
+          <select id="interes" name="interes">
+            <option>Automatización HVAC</option>
+            <option>Iluminación inteligente</option>
+            <option>Gestión energética IoT</option>
+            <option>Proyecto integral de edificio</option>
+          </select>
+        </div>
+        <div class="field"><label for="mensaje">Descripción del edificio</label><textarea id="mensaje" name="mensaje" placeholder="Superficie, tipología, instalaciones existentes y objetivos"></textarea></div>
+        <button class="btn" type="submit" style="width:100%">Enviar solicitud</button>
+        <p class="note">También puedes escribir directamente a alliance@digitalpoweralliance.org</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="center">Preguntas frecuentes</h2>
+    <div class="faq">
+      <details open>
+        <summary>¿Es necesario cambiar toda la instalación existente?</summary>
+        <p>No. Integramos la automatización sobre equipos y protocolos ya presentes siempre que sea viable. Cuando no lo es, proponemos la sustitución mínima necesaria y justificada por ahorro o funcionalidad.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto tarda en notarse el ahorro?</summary>
+        <p>Los primeros ahorros aparecen en las primeras semanas con optimización de secuencias, programación horaria y regulación. El ahorro estructural se consolida durante los primeros meses de monitorización y ajuste fino.</p>
+      </details>
+      <details>
+        <summary>¿La plataforma es compatible con distintos fabricantes?</summary>
+        <p>Sí. Apostamos por arquitecturas abiertas y protocolos estándar (BACnet, Modbus, KNX, MQTT, DALI) para evitar dependencias y facilitar escalabilidad futura.</p>
+      </details>
+      <details>
+        <summary>¿Ofrecéis soporte y mantenimiento tras la implantación?</summary>
+        <p>Contamos con servicios de monitorización, optimización continua y soporte técnico especializado para mantener el rendimiento del sistema en el tiempo.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>¿Hablamos de tu edificio?</h2>
+    <p>Pide un diagnóstico técnico sin compromiso y descubre cuánto puedes ahorrar automatizando HVAC, iluminación y energía con IoT.</p>
+    <a class="btn btn-light" href="#contacto">Quiero mi diagnóstico</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="fbrand">
+          <img src="../../assets/images/logo-dpa.jpg" alt="Digital Power Alliance">
+          <b>Digital Power Alliance</b>
+        </div>
+        <p>Automatización de edificios inteligentes: HVAC, iluminación y gestión energética con IoT. Eficiencia, datos y operación fiable.</p>
+      </div>
+      <div>
+        <h5>Contacto</h5>
+        <ul>
+          <li>Sitio web: <a href="https://digitalpoweralliance.org">www.digitalpoweralliance.org</a></li>
+          <li>Correo: <a href="mailto:alliance@digitalpoweralliance.org">alliance@digitalpoweralliance.org</a></li>
+          <li><a href="https://digitalpoweralliance.org">Digital Power Alliance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Secciones</h5>
+        <ul>
+          <li><a href="#soluciones">Soluciones</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#sectores">Sectores</a></li>
+          <li><a href="#contacto">Solicitar diagnóstico</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="support">With the support of CPV Micro, Distech, Jung, Orca, Prolyt, Redchoice, Somfy, Teleoptica, etc.</p>
+    <div class="legal">
+      <span>© 2024 Digital Power Alliance. Todos los derechos reservados.</span>
+      <span><a href="https://digitalpoweralliance.org">digitalpoweralliance.org</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
