@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPV Micro | Cables DAC, AOC y Transceptores Siemon 400G/800G para Data Centers</title>
+<meta name="description" content="Distribuidor autorizado de cables DAC, AOC y transceptores Siemon High-Speed Interconnects 400G/800G. Soluciones de interconexión para data centers en México. Cotiza hoy.">
+<style>
+  :root{
+    --navy:#163666;
+    --navy-dark:#0e2340;
+    --navy-light:#234c85;
+    --gray:#6b7280;
+    --gray-light:#f3f5f8;
+    --gray-mid:#e2e6ec;
+    --black:#0a0d12;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--black);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{text-decoration:none;color:inherit;}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px;}
+
+  /* HEADER */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:var(--white);
+    border-bottom:3px solid var(--navy);
+    box-shadow:0 2px 12px rgba(22,54,102,.08);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    height:76px;gap:24px;
+  }
+  .logo{display:flex;align-items:center;}
+  .logo img{height:44px;width:auto;}
+  .nav-links{display:flex;gap:30px;align-items:center;}
+  .nav-links a{
+    font-size:.92rem;font-weight:600;color:var(--navy-dark);
+    padding:6px 0;position:relative;transition:color .2s;
+  }
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:0;width:0;height:2px;
+    background:var(--navy);transition:width .25s;
+  }
+  .nav-links a:hover{color:var(--navy);}
+  .nav-links a:hover::after{width:100%;}
+  .btn{
+    display:inline-block;font-weight:700;border-radius:4px;
+    text-align:center;cursor:pointer;border:none;
+    transition:transform .15s,box-shadow .2s,background .2s;
+    font-family:inherit;
+  }
+  .btn-primary{
+    background:var(--navy);color:var(--white);
+    padding:14px 30px;font-size:.95rem;letter-spacing:.3px;
+  }
+  .btn-primary:hover{background:var(--navy-light);transform:translateY(-2px);box-shadow:0 8px 20px rgba(22,54,102,.3);}
+  .btn-outline{
+    background:transparent;color:var(--white);
+    border:2px solid var(--white);padding:13px 28px;font-size:.95rem;
+  }
+  .btn-outline:hover{background:var(--white);color:var(--navy);transform:translateY(-2px);}
+  .btn-sm{padding:10px 22px;font-size:.85rem;}
+  .nav .btn-primary{display:inline-block;}
+  .menu-toggle{display:none;background:none;border:none;font-size:1.6rem;color:var(--navy);}
+
+  /* HERO */
+  .hero{
+    position:relative;
+    background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy) 55%,#1c4176 100%);
+    color:var(--white);padding:96px 0 104px;overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(circle at 82% 18%,rgba(255,255,255,.10) 0,transparent 42%),
+      repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 64px);
+  }
+  .hero-grid{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;
+  }
+  .hero-tag{
+    display:inline-block;background:rgba(255,255,255,.14);
+    border:1px solid rgba(255,255,255,.32);
+    padding:7px 16px;border-radius:100px;
+    font-size:.78rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;
+    margin-bottom:24px;
+  }
+  .hero h1{
+    font-size:3.05rem;line-height:1.12;font-weight:800;
+    letter-spacing:-.5px;margin-bottom:22px;
+  }
+  .hero h1 span{color:#8fb6ee;}
+  .hero p.lead{
+    font-size:1.12rem;line-height:1.72;color:rgba(255,255,255,.88);
+    max-width:600px;margin-bottom:36px;
+  }
+  .hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:38px;}
+  .hero-stats{
+    display:flex;gap:40px;flex-wrap:wrap;
+    border-top:1px solid rgba(255,255,255,.2);padding-top:26px;
+  }
+  .stat strong{display:block;font-size:1.9rem;font-weight:800;color:#8fb6ee;line-height:1.1;}
+  .stat span{font-size:.82rem;color:rgba(255,255,255,.75);letter-spacing:.4px;}
+
+  /* HERO CARD / FORM */
+  .hero-card{
+    background:var(--white);border-radius:10px;
+    padding:34px 30px;box-shadow:0 24px 60px rgba(0,0,0,.3);
+    color:var(--black);
+  }
+  .hero-card h3{
+    font-size:1.32rem;color:var(--navy-dark);font-weight:800;
+    margin-bottom:6px;line-height:1.25;
+  }
+  .hero-card p.sub{
+    font-size:.88rem;color:var(--gray);margin-bottom:22px;
+  }
+  .field{margin-bottom:14px;}
+  .field label{
+    display:block;font-size:.78rem;font-weight:700;color:var(--navy-dark);
+    margin-bottom:6px;letter-spacing:.5px;text-transform:uppercase;
+  }
+  .field input,.field select,.field textarea{
+    width:100%;padding:12px 14px;border:1.5px solid var(--gray-mid);
+    border-radius:4px;font-size:.92rem;font-family:inherit;
+    color:var(--black);background:var(--gray-light);
+    transition:border-color .2s,background .2s;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{
+    outline:none;border-color:var(--navy);background:var(--white);
+  }
+  .hero-card .btn-primary{width:100%;margin-top:8px;padding:15px;font-size:.98rem;}
+  .form-note{font-size:.72rem;color:var(--gray);margin-top:12px;text-align:center;line-height:1.5;}
+
+  /* SECTION SHELL */
+  section{padding:88px 0;}
+  .sec-head{text-align:center;max-width:780px;margin:0 auto 56px;}
+  .sec-kicker{
+    font-size:.78rem;font-weight:800;letter-spacing:1.8px;
+    text-transform:uppercase;color:var(--navy);margin-bottom:14px;
+  }
+  .sec-head h2{
+    font-size:2.25rem;line-height:1.2;font-weight:800;
+    color:var(--navy-dark);letter-spacing:-.4px;margin-bottom:16px;
+  }
+  .sec-head p{font-size:1.04rem;color:var(--gray);line-height:1.7;}
+
+  /* PRODUCTOS */
+  .products{background:var(--gray-light);}
+  .product-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:26px;
+  }
+  .prod{
+    background:var(--white);border-radius:8px;padding:30px 26px;
+    border-top:4px solid var(--navy);
+    box-shadow:0 4px 18px rgba(22,54,102,.07);
+    transition:transform .22s,box-shadow .22s;
+  }
+  .prod:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(22,54,102,.16);}
+  .prod-icon{
+    width:52px;height:52px;border-radius:8px;background:var(--navy);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--white);font-weight:800;font-size:1.05rem;margin-bottom:18px;
+  }
+  .prod h3{font-size:1.18rem;color:var(--navy-dark);font-weight:800;margin-bottom:10px;}
+  .prod p{font-size:.94rem;color:var(--gray);margin-bottom:16px;line-height:1.65;}
+  .prod ul{list-style:none;font-size:.88rem;color:var(--navy-dark);}
+  .prod ul li{
+    padding-left:20px;position:relative;margin-bottom:8px;line-height:1.5;
+  }
+  .prod ul li::before{
+    content:"";position:absolute;left:0;top:7px;
+    width:9px;height:9px;background:var(--navy);border-radius:1px;
+  }
+
+  /* VELOCIDADES */
+  .speeds{background:var(--white);}
+  .speed-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .speed{
+    border:1.5px solid var(--gray-mid);border-radius:8px;
+    padding:28px 22px;text-align:center;
+    transition:border-color .22s,box-shadow .22s;
+  }
+  .speed:hover{border-color:var(--navy);box-shadow:0 12px 30px rgba(22,54,102,.12);}
+  .speed strong{
+    display:block;font-size:2rem;font-weight:800;color:var(--navy);
+    line-height:1;margin-bottom:10px;letter-spacing:-1px;
+  }
+  .speed span{font-size:.86rem;color:var(--gray);display:block;line-height:1.55;}
+
+  /* VENTAJAS */
+  .why{background:var(--navy-dark);color:var(--white);}
+  .why .sec-head h2{color:var(--white);}
+  .why .sec-head p{color:rgba(255,255,255,.78);}
+  .why .sec-kicker{color:#8fb6ee;}
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
+  .why-item{
+    background:rgba(255,255,255,.06);
+    border-left:3px solid #8fb6ee;
+    padding:26px 24px;border-radius:0 8px 8px 0;
+  }
+  .why-item h4{
+    font-size:1.08rem;font-weight:800;margin-bottom:10px;color:var(--white);
+  }
+  .why-item p{font-size:.92rem;color:rgba(255,255,255,.76);line-height:1.65;}
+
+  /* CTA BAND */
+  .band{
+    background:var(--white);
+    padding:0;
+  }
+  .band-inner{
+    background:linear-gradient(120deg,var(--navy) 0%,var(--navy-light) 100%);
+    border-radius:12px;padding:56px 48px;color:var(--white);
+    display:grid;grid-template-columns:1.4fr .6fr;gap:40px;
+    align-items:center;margin:0 0 88px;
+    box-shadow:0 20px 50px rgba(22,54,102,.28);
+  }
+  .band-inner h2{
+    font-size:2rem;font-weight:800;line-height:1.25;margin-bottom:12px;
+  }
+  .band-inner p{font-size:1rem;color:rgba(255,255,255,.85);line-height:1.7;}
+  .band-inner .band-cta{text-align:right;}
+
+  /* FORMULARIO LARGO */
+  .contacto{background:var(--gray-light);}
+  .contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;}
+  .contact-form{
+    background:var(--white);border-radius:10px;padding:38px 34px;
+    box-shadow:0 10px 34px rgba(22,54,102,.1);
+  }
+  .contact-form h3{
+    font-size:1.4rem;color:var(--navy-dark);font-weight:800;margin-bottom:8px;
+  }
+  .contact-form p.intro{font-size:.9rem;color:var(--gray);margin-bottom:24px;}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .contact-form .btn-primary{width:100%;margin-top:10px;padding:16px;}
+  .contact-info h3{
+    font-size:1.35rem;color:var(--navy-dark);font-weight:800;margin-bottom:22px;
+  }
+  .info-block{
+    background:var(--white);border-left:4px solid var(--navy);
+    border-radius:0 8px 8px 0;padding:20px 22px;margin-bottom:16px;
+    box-shadow:0 3px 12px rgba(22,54,102,.07);
+  }
+  .info-block h4{
+    font-size:.78rem;font-weight:800;letter-spacing:1.2px;
+    text-transform:uppercase;color:var(--navy);margin-bottom:8px;
+  }
+  .info-block p,.info-block a{
+    font-size:.95rem;color:var(--navy-dark);line-height:1.65;display:block;
+  }
+  .info-block a{font-weight:700;}
+  .info-block a:hover{color:var(--navy-light);text-decoration:underline;}
+  .phones{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin-top:4px;}
+  .phones span{font-size:.86rem;color:var(--gray);}
+  .phones strong{color:var(--navy-dark);display:block;font-size:.92rem;}
+
+  /* FOOTER */
+  footer{background:var(--black);color:rgba(255,255,255,.72);padding:60px 0 28px;}
+  .foot-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;
+    gap:40px;padding-bottom:40px;
+    border-bottom:1px solid rgba(255,255,255,.14);
+  }
+  footer .logo img{height:42px;filter:brightness(0) invert(1);margin-bottom:18px;}
+  footer p{font-size:.88rem;line-height:1.7;}
+  .foot-col h5{
+    color:var(--white);font-size:.8rem;letter-spacing:1.4px;
+    text-transform:uppercase;margin-bottom:18px;font-weight:800;
+  }
+  .foot-col ul{list-style:none;}
+  .foot-col ul li{margin-bottom:10px;font-size:.88rem;}
+  .foot-col ul li a{transition:color .2s;}
+  .foot-col ul li a:hover{color:#8fb6ee;}
+  .foot-bottom{
+    display:flex;justify-content:space-between;align-items:center;
+    gap:20px;padding-top:24px;flex-wrap:wrap;
+    font-size:.8rem;color:rgba(255,255,255,.55);
+  }
+  .foot-bottom a{color:#8fb6ee;font-weight:700;}
+
+  /* RESPONSIVE */
+  @media(max-width:1000px){
+    .hero-grid{grid-template-columns:1fr;gap:44px;}
+    .hero h1{font-size:2.4rem;}
+    .product-grid{grid-template-columns:1fr 1fr;}
+    .speed-grid{grid-template-columns:1fr 1fr;}
+    .why-grid{grid-template-columns:1fr;}
+    .band-inner{grid-template-columns:1fr;padding:40px 30px;}
+    .band-inner .band-cta{text-align:left;}
+    .contact-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:760px){
+    .nav-links{display:none;}
+    .menu-toggle{display:block;}
+    .hero{padding:64px 0 72px;}
+    .hero h1{font-size:2rem;}
+    .hero-stats{gap:26px;}
+    .stat strong{font-size:1.5rem;}
+    section{padding:64px 0;}
+    .sec-head h2{font-size:1.7rem;}
+    .product-grid,.speed-grid{grid-template-columns:1fr;}
+    .field-row{grid-template-columns:1fr;}
+    .phones{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .band-inner{padding:34px 24px;margin-bottom:64px;}
+    .band-inner h2{font-size:1.5rem;}
+    .contact-form{padding:28px 22px;}
+  }
+</style>
+</head>
+<body>
+<img src="hero.jpg" alt="Imagen de campaña" style="width:100%;height:auto;display:block;">
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="https://www.cpvmicro.com" target="_blank" rel="noopener">
+      <img src="../../assets/images/logo-cpv.png" alt="CPV Micro">
+    </a>
+    <nav class="nav-links">
+      <a href="#productos">Productos</a>
+      <a href="#velocidades">Velocidades</a>
+      <a href="#ventajas">Por qué CPV Micro</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#contacto">Cotizar ahora</a>
+    <button class="menu-toggle" aria-label="Menú">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-tag">Siemon High-Speed Interconnects</span>
+      <h1>Cables DAC, AOC y transceptores <span>400G / 800G</span> para data centers</h1>
+      <p class="lead">
+        Suministramos interconexiones de alta velocidad certificadas para infraestructura
+        de centros de datos. Cables direct attach copper (DAC), active optical (AOC) y
+        transceptores QSFP-DD y OSFP de la línea Siemon, con inventario en México y
+        asesoría técnica especializada.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#contacto">Solicitar cotización</a>
+        <a class="btn btn-outline" href="#productos">Ver productos</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>800G</strong><span>Hasta 800 Gbps por puerto</span></div>
+        <div class="stat"><strong>100G–800G</strong><span>Ecosistema completo</span></div>
+        <div class="stat"><strong>4 sedes</strong><span>Cobertura nacional</span></div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3>Cotiza tu proyecto de interconexión</h3>
+      <p class="sub">Respuesta de un especialista en menos de 24 horas hábiles.</p>
+      <form action="mailto:ventas@cpvmicro.com" method="post" enctype="text/plain">
+        <div class="field">
+          <label for="h-nombre">Nombre completo</label>
+          <input id="h-nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+        </div>
+        <div class="field">
+          <label for="h-empresa">Empresa</label>
+          <input id="h-empresa" name="empresa" type="text" placeholder="Nombre de tu empresa" required>
+        </div>
+        <div class="field">
+          <label for="h-correo">Correo corporativo</label>
+          <input id="h-correo" name="correo" type="email" placeholder="nombre@empresa.com" required>
+        </div>
+        <div class="field">
+          <label for="h-tel">Teléfono / WhatsApp</label>
+          <input id="h-tel" name="telefono" type="tel" placeholder="33 0000 0000" required>
+        </div>
+        <div class="field">
+          <label for="h-producto">Producto de interés</label>
+          <select id="h-producto" name="producto">
+            <option>Cable DAC 400G</option>
+            <option>Cable DAC 800G</option>
+            <option>Cable AOC 400G</option>
+            <option>Cable AOC 800G</option>
+            <option>Transceptores QSFP-DD 400G</option>
+            <option>Transceptores OSFP 800G</option>
+            <option>Patch cords de fibra OM4/OM5</option>
+            <option>Asesoría / proyecto integral</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+        <p class="form-note">
+          Al enviar aceptas que CPV Micro te contacte sobre esta solicitud.<br>
+          También puedes escribirnos a <strong>ventas@cpvmicro.com</strong>
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="products" id="productos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Línea de producto</div>
+      <h2>Interconexiones de alta velocidad para cada capa de tu red</h2>
+      <p>
+        Portafolio Siemon High-Speed Interconnects: soluciones diseñadas para racks,
+        salas de cómputo y enlaces entre filas y edificios, con pruebas de fábrica y
+        trazabilidad completa.
+      </p>
+    </div>
+
+    <div class="product-grid">
+      <div class="prod">
+        <div class="prod-icon">DAC</div>
+        <h3>Cables DAC (Direct Attach Copper)</h3>
+        <p>
+          Interconexión de cobre de baja latencia y bajo consumo para enlaces cortos
+          dentro del rack o entre racks adyacentes.
+        </p>
+        <ul>
+          <li>Velocidades 100G, 200G, 400G y 800G</li>
+          <li>Conectores QSFP28, QSFP-DD y OSFP</li>
+          <li>Longitudes de 0.5 m a 5 m</li>
+          <li>Opción break-out 1×400G a 4×100G</li>
+        </ul>
+      </div>
+
+      <div class="prod">
+        <div class="prod-icon">AOC</div>
+        <h3>Cables AOC (Active Optical)</h3>
+        <p>
+          Enlaces ópticos activos de mayor alcance, con menor peso y sin problema de
+          interferencia electromagnética en rutas largas.
+        </p>
+        <ul>
+          <li>Velocidades 100G a 800G</li>
+          <li>Alcance de 1 m hasta 100 m</li>
+          <li>Transceptores integrados de bajo consumo</li>
+          <li>Configuraciones break-out disponibles</li>
+        </ul>
+      </div>
+
+      <div class="prod">
+        <div class="prod-icon">TRX</div>
+        <h3>Transceptores 400G / 800G</h3>
+        <p>
+          Módulos ópticos y de cobre para switches, routers y equipos de interconexión
+          de alta densidad en data centers modernos.
+        </p>
+        <ul>
+          <li>Formatos QSFP-DD, OSFP y QSFP28</li>
+          <li>Óptica multimodo y monomodo</li>
+          <li>SR, DR, FR, LR y variantes</li>
+          <li>Compatibilidad verificada con switches líderes</li>
+        </ul>
+      </div>
+
+      <div class="prod">
+        <div class="prod-icon">FB</div>
+        <h3>Fibra óptica High-Speed</h3>
+        <p>
+          Patch cords y harness MTP/MPO de 12 y 16 fibras para trunking de alta
+          densidad en spines y hojas de 400G/800G.
+        </p>
+        <ul>
+          <li>OM4, OM5, OS1/OS2</li>
+          <li>MTP/MPO y breakout MPO a LC</li>
+          <li>Polaridad y limpieza de punta certificadas</li>
+        </ul>
+      </div>
+
+      <div class="prod">
+        <div class="prod-icon">PS</div>
+        <h3>Gestor de cables y pasivos</h3>
+        <p>
+          Organización y densidad de puertos para gabinetes de alto rendimiento,
+          complementando la línea de interconexión.
+        </p>
+        <ul>
+          <li>Charolas y organizadores de rack</li>
+          <li>Paneles de paso y adaptadores</li>
+          <li>Accesorios de montaje</li>
+        </ul>
+      </div>
+
+      <div class="prod">
+        <div class="prod-icon">SV</div>
+        <h3>Asesoría y valuación de proyecto</h3>
+        <p>
+          Te acompañamos desde el diseño de la ruta óptica hasta la entrega en sitio,
+          con selección de componentes según tu arquitectura.
+        </p>
+        <ul>
+          <li>Revisión de arquitectura spine-leaf</li>
+          <li>Dimensionamiento de alcances y presupuesto</li>
+          <li>Logística a los principales hubs de México</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VELOCIDADES -->
+<section class="speeds" id="velocidades">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Escalabilidad</div>
+      <h2>Migra de forma ordenada de 100G a 800G</h2>
+      <p>
+        Mezcla generaciones en tu infraestructura sin cambiar el cableado administrado:
+        el portafolio High-Speed Interconnects cubre cada etapa de crecimiento.
+      </p>
+    </div>
+
+    <div class="speed-grid">
+      <div class="speed">
+        <strong>100G</strong>
+        <span>QSFP28 enlaces de servidor y agregación</span>
+      </div>
+      <div class="speed">
+        <strong>200G</strong>
+        <span>QSFP56 para transición y alta densidad</span>
+      </div>
+      <div class="speed">
+        <strong>400G</strong>
+        <span>QSFP-DD en spines de nueva generación</span>
+      </div>
+      <div class="speed">
+        <strong>800G</strong>
+        <span>OSFP para el núcleo de mayor ancho de banda</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VENTAJAS -->
+<section class="why" id="ventajas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Por qué CPV Micro</div>
+      <h2>Especialistas en interconexión para data centers mexicanos</h2>
+      <p>
+        Más de una década conectando infraestructura crítica con soluciones
+        certificadas y soporte técnico local.
+      </p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-item">
+        <h4>Distribución autorizada</h4>
+        <p>
+          Producto original Siemon con garantía de fábrica, número de parte
+          verificable y soporte de fabricante.
+        </p>
+      </div>
+      <div class="why-item">
+        <h4>Disponibilidad en México</h4>
+        <p>
+          Inventario local de las referencias de mayor rotación y capacidad de
+          abasto programado para proyectos de gran escala.
+        </p>
+      </div>
+      <div class="why-item">
+        <h4>Ingeniería aplicada</h4>
+        <p>
+          Ingenieros que entienden spine-leaf, break-outs, presupuesto óptico y
+          compatibilidad con tus switches.
+        </p>
+      </div>
+      <div class="why-item">
+        <h4>Cobertura multi-ciudad</h4>
+        <p>
+          Equipos de venta y entrega en Guadalajara, CDMX, León y Monterrey, con
+          envíos a todo el país.
+        </p>
+      </div>
+      <div class="why-item">
+        <h4>Tiempos de respuesta cortos</h4>
+        <p>
+          Cotizaciones técnicas con listas de partes completas y alternativas de
+          alcance en menos de 24 horas hábiles.
+        </p>
+      </div>
+      <div class="why-item">
+        <h4>Enfoque en el proyecto</h4>
+        <p>
+          Seguimiento desde el diseño hasta la instalación, incluyendo etiquetado,
+          documentación y soporte post-venta.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="band">
+  <div class="wrap">
+    <div class="band-inner">
+      <div>
+        <h2>¿Listo para modernizar tu capa de interconexión?</h2>
+        <p>
+          Comparte tu lista de partes o arquitectura y recibe una cotización
+          con alternativas de alcance, tiempos de entrega y disponibilidad real.
+        </p>
+      </div>
+      <div class="band-cta">
+        <a class="btn btn-outline" href="#contacto">Hablar con un especialista</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-kicker">Contacto</div>
+      <h2>Solicita tu cotización</h2>
+      <p>
+        Cuéntanos qué necesitas y nuestro equipo te responde con disponibilidad y
+        precios. Atención a empresas, integradores y usuarios finales.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-form">
+        <h3>Formulario de cotización</h3>
+        <p class="intro">Los campos marcados son obligatorios.</p>
+        <form action="mailto:ventas@cpvmicro.com" method="post" enctype="text/plain">
+          <div class="field-row">
+            <div class="field">
+              <label for="c-nombre">Nombre</label>
+              <input id="c-nombre" name="nombre" type="text" placeholder="Nombre completo" required>
+            </div>
+            <div class="field">
+              <label for="c-empresa">Empresa</label>
+              <input id="c-empresa" name="empresa" type="text" placeholder="Empresa" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="c-correo">Correo corporativo</label>
+              <input id="c-correo" name="correo" type="email" placeholder="nombre@empresa.com" required>
+            </div>
+            <div class="field">
+              <label for="c-tel">Teléfono</label>
+              <input id="c-tel" name="telefono" type="tel" placeholder="Número de contacto" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="c-ciudad">Ciudad</label>
+              <input id="c-ciudad" name="ciudad" type="text" placeholder="Ciudad / estado">
+            </div>
+            <div class="field">
+              <label for="c-velocidad">Velocidad requerida</label>
+              <select id="c-velocidad" name="velocidad">
+                <option>100G</option>
+                <option>200G</option>
+                <option>400G</option>
+                <option>800G</option>
+                <option>Mixto / por definir</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="c-mensaje">Detalle del proyecto o lista de partes</label>
+            <textarea id="c-mensaje" name="mensaje" rows="4" placeholder="Cantidades, número de parte, alcance, fecha requerida..."></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Enviar y solicitar cotización</button>
+          <p class="form-note">
+            O escríbenos directamente a <strong>ventas@cpvmicro.com</strong> ·
+            WhatsApp <strong>+52 33 3616 2912</strong>
+          </p>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <h3>Datos de contacto</h3>
+
+        <div class="info-block">
+          <h4>Oficina principal</h4>
+          <p>Av. La Paz 2030A, Col. Americana,<br>Guadalajara, Jalisco</p>
+        </div>
+
+        <div class="info-block">
+          <h4>Correo corporativo</
