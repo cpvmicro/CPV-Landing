@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RedChoice LLC | Structured Cabling & Traceable Patch Cords – Siemon, Belden, Vericom</title>
+<meta name="description" content="RedChoice LLC supplies structured cabling systems and traceable patch cords from Siemon, Belden and Vericom for the US market. US-based support, fast quotes, full traceability.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--red:#b20c0e;--dark:#111;--grey:#555;--light:#f4f4f4}
+body{font-family:"Segoe UI",Arial,Helvetica,sans-serif;color:var(--dark);line-height:1.6;background:#fff}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.wrap{width:92%;max-width:1160px;margin:0 auto}
+/* HEADER */
+header{background:#fff;border-bottom:3px solid var(--red);position:sticky;top:0;z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px}
+.nav img{height:46px}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px;font-weight:600}
+.nav ul a:hover{color:var(--red)}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:12px 24px;font-weight:700;font-size:15px;border-radius:3px;border:2px solid var(--red);transition:.2s;cursor:pointer}
+.btn:hover{background:#8a090b;border-color:#8a090b}
+.btn.ghost{background:transparent;color:var(--red)}
+.btn.ghost:hover{background:var(--red);color:#fff}
+.btn.wt{background:#fff;color:var(--red);border-color:#fff}
+.btn.wt:hover{background:#eee}
+/* HERO */
+.hero{background:linear-gradient(115deg,#111 0%,#1e1e1e 55%,#b20c0e 140%);color:#fff;padding:74px 0 80px}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.eyebrow{display:inline-block;background:var(--red);color:#fff;font-size:12px;letter-spacing:1.6px;font-weight:700;padding:6px 14px;border-radius:2px;text-transform:uppercase;margin-bottom:18px}
+.hero h1{font-size:44px;line-height:1.14;font-weight:800;margin-bottom:18px}
+.hero h1 span{color:#ff6a6c}
+.hero p{font-size:18px;color:#d6d6d6;margin-bottom:28px;max-width:600px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-card{background:#fff;color:var(--dark);padding:28px;border-top:5px solid var(--red);border-radius:4px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.hero-card h3{font-size:19px;margin-bottom:6px}
+.hero-card p{font-size:14px;color:var(--grey);margin-bottom:16px}
+.hero-card ul{list-style:none;font-size:14px}
+.hero-card li{padding:7px 0 7px 24px;position:relative;border-bottom:1px solid #eee}
+.hero-card li:before{content:"\2713";position:absolute;left:0;color:var(--red);font-weight:800}
+.hero-card li:last-child{border-bottom:none}
+/* TRUST BAR */
+.trust{background:var(--light);border-bottom:1px solid #e2e2e2;padding:26px 0}
+.trust .row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.trust strong{display:block;font-size:30px;color:var(--red);font-weight:800;line-height:1.1}
+.trust span{font-size:13px;color:var(--grey);text-transform:uppercase;letter-spacing:.8px;font-weight:600}
+/* SECTIONS */
+section{padding:72px 0}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 46px}
+.sec-head h2{font-size:33px;font-weight:800;margin-bottom:12px}
+.sec-head h2:after{content:"";display:block;width:64px;height:4px;background:var(--red);margin:14px auto 0}
+.sec-head p{color:var(--grey);font-size:16px}
+/* BRANDS */
+.brands{background:#fff}
+.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.bcard{border:1px solid #e3e3e3;border-radius:5px;padding:30px 26px;transition:.22s;border-bottom:4px solid #ddd}
+.bcard:hover{border-bottom-color:var(--red);box-shadow:0 12px 30px rgba(0,0,0,.09);transform:translateY(-4px)}
+.bcard h3{font-size:22px;font-weight:800;letter-spacing:.5px;margin-bottom:8px}
+.bcard .tag{display:inline-block;background:#111;color:#fff;font-size:11px;font-weight:700;padding:3px 9px;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}
+.bcard p{color:var(--grey);font-size:15px}
+/* PRODUCTS */
+.products{background:var(--light)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.pcard{background:#fff;border-radius:5px;padding:28px 24px;border-top:4px solid var(--red)}
+.pcard h4{font-size:17px;margin-bottom:10px;font-weight:800}
+.pcard p{font-size:14px;color:var(--grey)}
+.pcard .ico{width:42px;height:42px;background:var(--red);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;margin-bottom:16px}
+/* TRACEABILITY */
+.trace{background:#111;color:#fff}
+.trace .grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.trace h2{font-size:33px;font-weight:800;margin-bottom:18px}
+.trace h2:after{content:"";display:block;width:64px;height:4px;background:var(--red);margin-top:14px}
+.trace p{color:#c9c9c9;margin-bottom:18px;font-size:16px}
+.trace ol{list-style:none;counter-reset:t}
+.trace li{counter-increment:t;position:relative;padding:12px 0 12px 52px;border-bottom:1px solid #2c2c2c;font-size:15px}
+.trace li:before{content:counter(t);position:absolute;left:0;top:12px;width:32px;height:32px;background:var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#fff}
+.trace li:last-child{border-bottom:none}
+.trace li strong{color:#fff;display:block;font-size:15px}
+.trace li span{color:#9a9a9a;font-size:13px}
+/* PROCESS */
+.pstep{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.pstep .item{position:relative;padding:0 8px}
+.pstep .num{width:56px;height:56px;border:3px solid var(--red);color:var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;margin:0 auto 16px}
+.pstep h4{font-size:16px;margin-bottom:8px}
+.pstep p{font-size:14px;color:var(--grey)}
+/* FORM */
+.cta-form{background:linear-gradient(120deg,#b20c0e 0%,#7d080a 100%);color:#fff}
+.cta-form .grid{display:grid;grid-template-columns:1fr 1.05fr;gap:46px;align-items:start}
+.cta-form h2{font-size:32px;font-weight:800;margin-bottom:14px}
+.cta-form p{font-size:16px;color:#f6d9d9;margin-bottom:22px}
+.contact-list{list-style:none;font-size:15px}
+.contact-list li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.contact-list li:last-child{border-bottom:none}
+.contact-list a{font-weight:700;color:#fff}
+.contact-list span{display:block;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#f3b9ba;font-weight:700}
+form{background:#fff;padding:30px;border-radius:5px;color:var(--dark)}
+form h3{font-size:19px;margin-bottom:18px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{margin-bottom:14px}
+label{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--grey);margin-bottom:6px}
+input,select,textarea{width:100%;padding:11px 13px;border:1px solid #ccc;border-radius:3px;font-size:15px;font-family:inherit;background:#fcfcfc}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red);background:#fff}
+textarea{resize:vertical;min-height:86px}
+form .btn{width:100%;text-align:center;font-size:16px;margin-top:6px}
+.fine{font-size:12px;color:#888;margin-top:12px;text-align:center}
+/* FOOTER */
+footer{background:#0b0b0b;color:#bdbdbd;padding:52px 0 0;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:34px;padding-bottom:38px}
+footer h4{color:#fff;font-size:15px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;margin-bottom:16px}
+footer ul{list-style:none}
+footer li{padding:5px 0}
+footer a:hover{color:#ff6a6c}
+.fbrand img{height:44px;background:#fff;padding:6px 10px;border-radius:3px;margin-bottom:16px}
+.fbrand p{font-size:13.5px;color:#9c9c9c}
+.fbot{border-top:1px solid #242424;padding:18px 0;display:flex;justify-content:space-between;gap:14px;font-size:13px;color:#7d7d7d;flex-wrap:wrap}
+.fbot a{color:#bdbdbd}
+/* RESPONSIVE */
+@media(max-width:980px){
+.hero .grid,.trace .grid,.cta-form .grid{grid-template-columns:1fr}
+.bgrid{grid-template-columns:1fr}
+.pgrid{grid-template-columns:repeat(2,1fr)}
+.pstep{grid-template-columns:repeat(2,1fr)}
+.fgrid{grid-template-columns:repeat(2,1fr)}
+.trust .row{grid-template-columns:repeat(2,1fr)}
+.hero h1{font-size:34px}
+.nav ul{display:none}
+}
+@media(max-width:560px){
+.pgrid,.pstep,.frow,.fgrid{grid-template-columns:1fr}
+section{padding:52px 0}
+.hero{padding:50px 0 56px}
+.hero h1{font-size:28px}
+.sec-head h2,.trace h2,.cta-form h2{font-size:25px}
+}
+</style>
+</head>
+<body>
+<img src="hero.jpg" alt="Imagen de campaña" style="width:100%;height:auto;display:block;">
+
+<header>
+  <div class="wrap nav">
+    <a href="https://www.redchoice.us"><img src="../../assets/images/logo-redchoice.png" alt="RedChoice LLC logo"></a>
+    <nav>
+      <ul>
+        <li><a href="#brands">Brands</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#traceability">Traceability</a></li>
+        <li><a href="#quote">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#quote">Request a Quote</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Serving the US Market</span>
+      <h1>Structured Cabling &amp; <span>Traceable Patch Cords</span> Built for Mission-Critical Networks</h1>
+      <p>RedChoice LLC delivers authenticated Siemon, Belden and Vericom cabling infrastructure with full lot traceability, competitive US pricing and direct technical support from our San Antonio headquarters.</p>
+      <div class="cta">
+        <a class="btn wt" href="#quote">Get Pricing in 24 Hours</a>
+        <a class="btn ghost" style="color:#fff;border-color:#fff" href="#brands">Explore Brands</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Why Networks Choose RedChoice</h3>
+      <p>Trusted supply partner for integrators, data centers and enterprise IT.</p>
+      <ul>
+        <li>Authentic Siemon, Belden &amp; Vericom products</li>
+        <li>Lot-level, serial-level traceability</li>
+        <li>Fast quotes &amp; US-based inventory</li>
+        <li>Dedicated engineering support</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap row">
+    <div><strong>3</strong><span>Premium Brands</span></div>
+    <div><strong>100%</strong><span>Traceable Lots</span></div>
+    <div><strong>24h</strong><span>Quote Response</span></div>
+    <div><strong>USA</strong><span>Based &amp; Supported</span></div>
+  </div>
+</div>
+
+<section class="brands" id="brands">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Authorized Brand Portfolio</h2>
+      <p>We supply the industry's most trusted structured cabling brands — sourced through verified channels with full documentation.</p>
+    </div>
+    <div class="bgrid">
+      <div class="bcard">
+        <span class="tag">Category &amp; Patch</span>
+        <h3>SIEMON</h3>
+        <p>Category 6A and Category 6 systems, high-performance patch cords, outlets, panels and TermiPoint connectivity engineered for consistency across the channel.</p>
+      </div>
+      <div class="bcard">
+        <span class="tag">Enterprise Infrastructure</span>
+        <h3>BELDEN</h3>
+        <p>Industrial-grade copper and fiber cabling, precision patch cords and connectivity solutions for data centers, schools and high-density enterprise networks.</p>
+      </div>
+      <div class="bcard">
+        <span class="tag">Value Performance</span>
+        <h3>VERICOM</h3>
+        <p>Cost-effective structured cabling and certified patch cords — an ideal fit for volume deployments and multi-site rollouts with dependable performance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>What We Supply</h2>
+      <p>A complete structured cabling bill of materials, from the rack to the workstation.</p>
+    </div>
+    <div class="pgrid">
+      <div class="pcard">
+        <div class="ico">01</div>
+        <h4>Traceable Patch Cords</h4>
+        <p>Cat5e, Cat6 and Cat6A cords with lot codes, test data and full manufacturing traceability.</p>
+      </div>
+      <div class="pcard">
+        <div class="ico">02</div>
+        <h4>Copper Cable</h4>
+        <p>Bulk UTP and F/UTP cabling in boxed and reeled formats for every project size.</p>
+      </div>
+      <div class="pcard">
+        <div class="ico">03</div>
+        <h4>Connectivity</h4>
+        <p>Keystone jacks, outlets, faceplates, patch panels and distribution hardware.</p>
+      </div>
+      <div class="pcard">
+        <div class="ico">04</div>
+        <h4>Fiber &amp; Accessories</h4>
+        <p>Fiber optic cords, trunks, enclosures and installation accessories from leading brands.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trace" id="traceability">
+  <div class="wrap grid">
+    <div>
+      <h2>Total Traceability, Every Lot</h2>
+      <p>For regulated, government and enterprise environments, knowing exactly where every cord and cable came from is not optional. Our traceability program follows each item from factory to rack.</p>
+      <p>Every shipment ships with documentation you can audit and archive.</p>
+    </div>
+    <div>
+      <ol>
+        <li><strong>Manufacturer Lot ID</strong><span>Recorded at the source for every cable and patch cord.</span></li>
+        <li><strong>Serialized Cartons</strong><span>Packaging and labels linked to the purchase order.</span></li>
+        <li><strong>Performance Test Data</strong><span>Factory test reports available on request.</span></li>
+        <li><strong>Digital Certificates</strong><span>Compliance documentation delivered with each order.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>How We Work</h2>
+      <p>A simple, transparent process from quote to delivery.</p>
+    </div>
+    <div class="pstep">
+      <div class="item">
+        <div class="num">1</div>
+        <h4>Send Your BOM</h4>
+        <p>Share your cable schedule, drawings or a simple list of parts.</p>
+      </div>
+      <div class="item">
+        <div class="num">2</div>
+        <h4>Get a Fast Quote</h4>
+        <p>Competitive US pricing returned typically within 24 hours.</p>
+      </div>
+      <div class="item">
+        <div class="num">3</div>
+        <h4>Confirm &amp; Schedule</h4>
+        <p>We align lead times and delivery to your project milestones.</p>
+      </div>
+      <div class="item">
+        <div class="num">4</div>
+        <h4>Ship &amp; Document</h4>
+        <p>Traceable delivery with full certification paperwork.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-form" id="quote">
+  <div class="wrap grid">
+    <div>
+      <h2>Request Your Quote Today</h2>
+      <p>Tell us what your project needs. Our team will respond with pricing, availability and traceability documentation — usually within one business day.</p>
+      <ul class="contact-list">
+        <li><span>Company</span><strong>RedChoice LLC</strong></li>
+        <li><span>Phone (USA)</span><a href="tel:+12104241898">+1 (210) 424 1898</a></li>
+        <li><span>Email</span><a href="mailto:sales@redchoice.us">sales@redchoice.us</a></li>
+        <li><span>Website</span><a href="https://www.redchoice.us" target="_blank" rel="noopener">www.redchoice.us</a></li>
+        <li><span>Group</span><a href="https://www.redchoice.net" target="_blank" rel="noopener">Part of Redchoice Group — www.redchoice.net</a></li>
+      </ul>
+    </div>
+    <form action="mailto:sales@redchoice.us" method="post" enctype="text/plain">
+      <h3>Get a Quote</h3>
+      <div class="frow">
+        <div class="field"><label for="name">Full Name</label><input id="name" name="name" type="text" placeholder="John Smith" required></div>
+        <div class="field"><label for="company">Company</label><input id="company" name="company" type="text" placeholder="Company LLC" required></div>
+      </div>
+      <div class="frow">
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@company.com" required></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="+1 (210) 000 0000"></div>
+      </div>
+      <div class="field">
+        <label for="brand">Brand of Interest</label>
+        <select id="brand" name="brand">
+          <option>Siemon</option>
+          <option>Belden</option>
+          <option>Vericom</option>
+          <option>Mixed / Not Sure Yet</option>
+        </select>
+      </div>
+      <div class="field"><label for="message">Project Details</label><textarea id="message" name="message" placeholder="List cable schedule, quantities, delivery location and timeline..."></textarea></div>
+      <button class="btn" type="submit">Send Quote Request</button>
+      <p class="fine">Your request goes directly to sales@redchoice.us — RedChoice LLC, +1 (210) 424 1898</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <a href="https://www.redchoice.us"><img src="../../assets/images/logo-redchoice.png" alt="RedChoice LLC logo"></a>
+        <p>RedChoice LLC supplies structured cabling and traceable patch cords from Siemon, Belden and Vericom to integrators, data centers and enterprise customers across the United States.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="https://www.redchoice.us">www.redchoice.us</a></li>
+          <li><a href="https://www.redchoice.net" target="_blank" rel="noopener">Redchoice Group</a></li>
+          <li><a href="#brands">Brands</a></li>
+          <li><a href="#traceability">Traceability</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Patch Cords</a></li>
+          <li><a href="#products">Copper Cable</a></li>
+          <li><a href="#products">Connectivity</a></li>
+          <li><a href="#products">Fiber &amp; Accessories</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><strong style="color:#fff">RedChoice LLC</strong></li>
+          <li>Phone (USA): <a href="tel:+12104241898">+1 (210) 424 1898</a></li>
+          <li>Email: <a href="mailto:sales@redchoice.us">sales@redchoice.us</a></li>
+          <li>Web: <a href="https://www.redchoice.us">www.redchoice.us</a></li>
+          <li>Part of Redchoice Group — <a href="https://www.redchoice.net" target="_blank" rel="noopener">www.redchoice.net</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>&copy; 2024 RedChoice LLC. All rights reserved.</span>
+      <span>Part of <a href="https://www.redchoice.net" target="_blank" rel="noopener">Redchoice Group</a> — <a href="https://www.redchoice.us">www.redchoice.us</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
