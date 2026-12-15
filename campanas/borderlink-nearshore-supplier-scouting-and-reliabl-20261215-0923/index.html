@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Borderlink — Nearshore Supplier Scouting &amp; Reliable Contract Manufacturing in Mexico</title>
+<meta name="description" content="Borderlink helps US manufacturers scout, qualify and manage reliable contract manufacturing partners in Mexico. Nearshore sourcing, supplier audits, and production oversight.">
+<style>
+  :root{
+    --charcoal:#1b1b1d;
+    --graphite:#2b2c30;
+    --slate:#4a4c52;
+    --smoke:#8b8d94;
+    --mist:#e4e5e8;
+    --paper:#f6f6f7;
+    --white:#ffffff;
+    --line:#d6d7db;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    color:var(--graphite);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{color:var(--charcoal);line-height:1.15;margin:0 0 .5em;font-weight:700;letter-spacing:-.02em;}
+  p{margin:0 0 1em;}
+  a{color:var(--charcoal);text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 24px;}
+
+  /* HEADER */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.96);
+    border-bottom:1px solid var(--line);
+    backdrop-filter:saturate(150%) blur(6px);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0;}
+  .brand{display:flex;align-items:center;gap:12px;cursor:default;}
+  .brand img{height:42px;width:auto;}
+  .brand span{font-size:19px;font-weight:700;color:var(--charcoal);letter-spacing:-.03em;}
+  .nav-links{display:flex;align-items:center;gap:28px;font-size:14.5px;font-weight:600;color:var(--slate);}
+  .nav-links a:hover{color:var(--charcoal);}
+  .btn{
+    display:inline-block;padding:13px 26px;border-radius:6px;font-weight:700;font-size:14.5px;
+    letter-spacing:.02em;text-align:center;transition:.18s ease;border:1px solid transparent;cursor:pointer;
+  }
+  .btn-primary{background:var(--charcoal);color:var(--white);}
+  .btn-primary:hover{background:var(--slate);}
+  .btn-ghost{background:transparent;color:var(--charcoal);border-color:var(--charcoal);}
+  .btn-ghost:hover{background:var(--charcoal);color:var(--white);}
+  .btn-light{background:var(--white);color:var(--charcoal);}
+  .btn-light:hover{background:var(--mist);}
+
+  /* HERO */
+  .hero{
+    background:linear-gradient(160deg,#1b1b1d 0%,#2b2c30 55%,#4a4c52 100%);
+    color:var(--paper);
+    padding:96px 0 110px;
+    position:relative;overflow:hidden;
+  }
+  .hero:after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%, rgba(255,255,255,.10), transparent 55%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative;z-index:2;}
+  .eyebrow{
+    display:inline-block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--mist);border:1px solid rgba(255,255,255,.28);padding:7px 14px;border-radius:100px;margin-bottom:22px;
+  }
+  .hero h1{font-size:clamp(34px,4.6vw,56px);color:var(--white);margin-bottom:20px;}
+  .hero p.lead{font-size:18px;color:var(--mist);max-width:560px;margin-bottom:32px;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;}
+  .hero-card{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:28px;
+    backdrop-filter:blur(4px);
+  }
+  .hero-card h3{color:var(--white);font-size:17px;margin-bottom:16px;letter-spacing:0;}
+  .hero-card ul{list-style:none;margin:0;padding:0;}
+  .hero-card li{
+    display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.16);
+    font-size:14.5px;color:var(--mist);
+  }
+  .hero-card li:last-child{border-bottom:none;}
+  .hero-card li b{color:var(--white);}
+  .tick{
+    flex:0 0 18px;height:18px;border-radius:50%;background:var(--white);color:var(--charcoal);
+    font-size:11px;display:flex;align-items:center;justify-content:center;margin-top:3px;font-weight:700;
+  }
+
+  /* STAT BAR */
+  .statbar{background:var(--paper);border-bottom:1px solid var(--line);}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:38px 0;text-align:center;}
+  .stats .num{font-size:32px;font-weight:700;color:var(--charcoal);letter-spacing:-.03em;}
+  .stats .lbl{font-size:13px;color:var(--slate);text-transform:uppercase;letter-spacing:.1em;font-weight:600;}
+
+  /* SECTIONS */
+  section{padding:84px 0;}
+  .sec-head{max-width:760px;margin-bottom:48px;}
+  .sec-head .kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--smoke);margin-bottom:12px;}
+  .sec-head h2{font-size:clamp(26px,3.2vw,38px);}
+  .sec-head p{color:var(--slate);font-size:17px;}
+
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:10px;padding:30px;
+    transition:.2s ease;
+  }
+  .card:hover{border-color:var(--charcoal);transform:translateY(-3px);box-shadow:0 14px 30px rgba(27,27,29,.08);}
+  .card .ic{
+    width:46px;height:46px;border-radius:9px;background:var(--charcoal);color:var(--white);
+    display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:700;margin-bottom:18px;
+  }
+  .card h3{font-size:18px;margin-bottom:10px;}
+  .card p{font-size:15px;color:var(--slate);margin:0;}
+
+  /* DARK BAND */
+  .band{background:var(--charcoal);color:var(--paper);}
+  .band h2,.band h3{color:var(--white);}
+  .band .sec-head p{color:var(--mist);}
+  .band .sec-head .kicker{color:var(--smoke);}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+  .step{border-top:2px solid var(--smoke);padding-top:20px;}
+  .step .n{font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--smoke);margin-bottom:10px;}
+  .step h3{font-size:17px;margin-bottom:8px;}
+  .step p{font-size:14.5px;color:var(--mist);margin:0;}
+
+  /* TWO COL */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+  .checklist{list-style:none;padding:0;margin:0;}
+  .checklist li{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px;}
+  .checklist li:last-child{border-bottom:none;}
+  .checklist .tick{background:var(--charcoal);color:var(--white);}
+  .panel{
+    background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:34px;
+  }
+  .panel h3{font-size:20px;}
+  .panel ul{margin:0;padding-left:18px;color:var(--slate);font-size:15px;}
+  .panel li{margin-bottom:8px;}
+
+  /* QUOTE */
+  .quote{
+    background:var(--paper);border-left:4px solid var(--charcoal);padding:32px;border-radius:0 10px 10px 0;
+    font-size:19px;color:var(--charcoal);font-style:italic;line-height:1.55;
+  }
+  .quote cite{display:block;margin-top:16px;font-size:14px;font-style:normal;color:var(--slate);font-weight:600;}
+
+  /* FAQ */
+  .faq{display:grid;gap:14px;max-width:860px;}
+  details{
+    border:1px solid var(--line);border-radius:9px;background:var(--white);padding:0 22px;
+  }
+  details[open]{border-color:var(--charcoal);}
+  summary{
+    cursor:pointer;padding:19px 0;font-weight:700;font-size:16px;color:var(--charcoal);
+    list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary:after{content:"+";font-size:22px;font-weight:400;color:var(--smoke);line-height:1;}
+  details[open] summary:after{content:"–";}
+  details p{font-size:15px;color:var(--slate);padding-bottom:20px;margin:0;}
+
+  /* FORM */
+  .form-sec{background:var(--paper);}
+  .form-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:start;}
+  form{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:34px;}
+  .field{margin-bottom:18px;}
+  .field label{display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--slate);margin-bottom:7px;}
+  .field input,.field select,.field textarea{
+    width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:7px;font-size:15px;
+    font-family:inherit;color:var(--charcoal);background:var(--white);
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--charcoal);box-shadow:0 0 0 3px rgba(27,27,29,.08);}
+  .field textarea{min-height:110px;resize:vertical;}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  form .btn{width:100%;padding:16px;font-size:15.5px;margin-top:6px;}
+  .fine{font-size:12.5px;color:var(--smoke);margin-top:14px;margin-bottom:0;}
+  .contact-list{list-style:none;padding:0;margin:0;}
+  .contact-list li{padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;}
+  .contact-list li:last-child{border-bottom:none;}
+  .contact-list .k{display:block;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--smoke);margin-bottom:4px;}
+  .contact-list a{font-weight:600;color:var(--charcoal);}
+  .contact-list a:hover{text-decoration:underline;}
+
+  /* FOOTER */
+  footer{background:var(--charcoal);color:var(--mist);padding:64px 0 30px;font-size:14.5px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.14);}
+  footer h4{color:var(--white);font-size:14px;text-transform:uppercase;letter-spacing:.14em;margin-bottom:18px;}
+  footer ul{list-style:none;padding:0;margin:0;}
+  footer li{margin-bottom:10px;}
+  footer a{color:var(--mist);}
+  footer a:hover{color:var(--white);text-decoration:underline;}
+  .foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px;}
+  .foot-brand img{height:38px;width:auto;filter:brightness(0) invert(1);}
+  .foot-brand span{font-size:18px;font-weight:700;color:var(--white);letter-spacing:-.02em;}
+  .foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding-top:24px;font-size:13px;color:var(--smoke);}
+
+  @media (max-width:960px){
+    .hero-grid,.two,.form-grid,.foot-grid{grid-template-columns:1fr;gap:36px;}
+    .grid3{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr 1fr;}
+    .stats{grid-template-columns:1fr 1fr;gap:32px 16px;}
+    .nav-links{display:none;}
+  }
+  @media (max-width:560px){
+    .steps{grid-template-columns:1fr;}
+    .row2{grid-template-columns:1fr;}
+    section{padding:60px 0;}
+    .hero{padding:64px 0 72px;}
+  }
+</style>
+</head>
+<body>
+<img src="hero.jpg" alt="Imagen de campaña" style="width:100%;height:auto;display:block;">
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <img src="../../assets/images/logo-borderlink.png" alt="Borderlink logo">
+      <span>Borderlink</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#why">Why Mexico</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary" href="#contact">Request a Scouting Brief</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Nearshore Supplier Scouting &amp; Contract Manufacturing</span>
+      <h1>Verified Mexican manufacturing partners, without the risk of going alone.</h1>
+      <p class="lead">Borderlink scouts, audits and coordinates contract manufacturers in Mexico for US producers. You get qualified suppliers, documented capability, and production oversight — so reshoring becomes a plan instead of a gamble.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#contact">Get a Scouting Brief</a>
+        <a class="btn btn-ghost" href="#services" style="color:#f6f6f7;border-color:rgba(255,255,255,.45);">See How It Works</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>What a Borderlink engagement delivers</h3>
+      <ul>
+        <li><span class="tick">✓</span><span><b>Shortlist in 3 weeks</b> — pre-qualified plants matched to your drawing set and volumes.</span></li>
+        <li><span class="tick">✓</span><span><b>On-site audits</b> — capacity, quality systems, labor stability and risk scored on one sheet.</span></li>
+        <li><span class="tick">✓</span><span><b>Contract &amp; pricing support</b> — commercial terms, tooling ownership, IP protection.</span></li>
+        <li><span class="tick">✓</span><span><b>Production oversight</b> — first-article approvals and ongoing quality follow-up.</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<div class="statbar">
+  <div class="wrap stats">
+    <div><div class="num">3 wks</div><div class="lbl">To Shortlist</div></div>
+    <div><div class="num">100%</div><div class="lbl">Audited Plants</div></div>
+    <div><div class="num">4</div><div class="lbl">Regional Hubs</div></div>
+    <div><div class="num">1</div><div class="lbl">Point of Contact</div></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Services</div>
+      <h2>Everything between "we want to source in Mexico" and "the first good part shipped".</h2>
+      <p>Most manufacturers lose months — and sometimes a full production run — learning how nearshore sourcing really works. Borderlink compresses that curve with hands-on scouting and continuous oversight.</p>
+    </div>
+    <div class="grid3">
+      <article class="card">
+        <div class="ic">01</div>
+        <h3>Supplier Scouting</h3>
+        <p>We read your prints, process and volumes, then map them to Mexican plants that actually run that work. No generic directories, no cold outreach to facilities that can't quote.</p>
+      </article>
+      <article class="card">
+        <div class="ic">02</div>
+        <h3>Capability &amp; Quality Audits</h3>
+        <p>On-site evaluations covering equipment, capacity headroom, QA systems, certifications, workforce retention and financial stability — all scored on one comparable matrix.</p>
+      </article>
+      <article class="card">
+        <div class="ic">03</div>
+        <h3>Commercial &amp; Contract Support</h3>
+        <p>Quotation normalization, tooling and IP ownership clauses, lead-time commitments and payment terms. We sit on your side of the table, in Spanish and English.</p>
+      </article>
+      <article class="card">
+        <div class="ic">04</div>
+        <h3>Production Oversight</h3>
+        <p>Sample and first-article tracking, corrective-action follow-up, and regular status reporting from the plant floor so surprises surface early, not at the border.</p>
+      </article>
+      <article class="card">
+        <div class="ic">05</div>
+        <h3>Logistics &amp; Transit Planning</h3>
+        <p>Cross-border routing options, consolidation, documentation and lead-time reserves mapped to your inventory strategy and reorder points.</p>
+      </article>
+      <article class="card">
+        <div class="ic">06</div>
+        <h3>Ongoing Supplier Management</h3>
+        <p>Quarterly performance reviews, escalations, backup-supplier development and re-sourcing support if a plant stops performing.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Process</div>
+      <h2>A transparent four-stage path from brief to production.</h2>
+      <p>You always know where the project stands, which suppliers are in play, and what decision is required from your team next.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="n">STAGE 01</div>
+        <h3>Intake Brief</h3>
+        <p>A 45-minute working session on your part family, annual volumes, tolerances, target landed cost and timeline.</p>
+      </div>
+      <div class="step">
+        <div class="n">STAGE 02</div>
+        <h3>Scouting &amp; Screening</h3>
+        <p>Desk research and calls across our Mexican network. Typically 6–10 facilities screened, 3 shortlisted.</p>
+      </div>
+      <div class="step">
+        <div class="n">STAGE 03</div>
+        <h3>Audit &amp; Compare</h3>
+        <p>On-site audits, sample quotations and a side-by-side scoring matrix with a clear recommendation.</p>
+      </div>
+      <div class="step">
+        <div class="n">STAGE 04</div>
+        <h3>Ramp &amp; Oversight</h3>
+        <p>Contract execution, first-article approval and structured follow-up through steady-state production.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap two">
+    <div>
+      <div class="sec-head">
+        <div class="kicker">Why Mexico</div>
+        <h2>Nearshore is not a trend. It is a supply-chain correction.</h2>
+        <p>For US manufacturers, Mexico combines proximity with real industrial depth — if, and only if, the right supplier is chosen.</p>
+      </div>
+      <ul class="checklist">
+        <li><span class="tick">✓</span><span><b>Days, not months, of transit</b> — truck freight instead of ocean containers removes weeks of pipeline inventory.</span></li>
+        <li><span class="tick">✓</span><span><b>Same-time-zone collaboration</b> — engineering changes and quality issues get resolved in a phone call.</span></li>
+        <li><span class="tick">✓</span><span><b>Mature industrial base</b> — machining, stamping, injection molding, sheet metal, electronics and assemblies.</span></li>
+        <li><span class="tick">✓</span><span><b>Duty and trade advantages</b> — we help you map the origin rules that fit your product and program.</span></li>
+        <li><span class="tick">✓</span><span><b>Reduced exposure</b> — diversify away from single-region concentration without rebuilding your entire process.</span></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Typical programs we support</h3>
+      <ul>
+        <li>CNC machining and metal fabrication</li>
+        <li>Injection molding and tooling</li>
+        <li>Sheet metal enclosures and assemblies</li>
+        <li>Wire harnesses and electromechanical builds</li>
+        <li>Packaging and secondary operations</li>
+        <li>Dual-source option development</li>
+      </ul>
+      <p style="margin-top:22px;font-size:14.5px;color:var(--slate);">Not on the list? Send the drawing set — if we cannot serve it well, we will tell you in the first call.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="quote">
+      "We had two failed supplier attempts in Mexico before Borderlink. Their audit found the capacity problem we had missed, and the plant they recommended hit first-article approval in five weeks. That is a different job entirely."
+      <cite>— Operations Director, US industrial equipment manufacturer</cite>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--paper);">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2>Questions US manufacturers ask us first.</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>How long does scouting take before I see suppliers?</summary>
+        <p>Most projects receive a shortlist of three qualified facilities within three weeks of the intake brief. Complex part families with multiple processes may take four to five weeks.</p>
+      </details>
+      <details>
+        <summary>Do you manufacture anything yourself?</summary>
+        <p>No. Borderlink is independent. Our value is scouting, auditing and oversight — we do not run plants, so our recommendation is never driven by filling our own capacity.</p>
+      </details>
+      <details>
+        <summary>How do you protect our drawings and intellectual property?</summary>
+        <p>Every engagement starts with a mutual NDA covering your drawings, specifications and pricing. Audits include IP-handling practices, and contracts we support include explicit tooling and design ownership clauses.</p>
+      </details>
+      <details>
+        <summary>What does a program cost?</summary>
+        <p>Fees depend on scope: scouting-only, audit-only, or full end-to-end management. We quote a fixed fee per stage so you can stop at any point without penalty. Ask for the stage pricing sheet with your scouting brief.</p>
+      </details>
+      <details>
+        <summary>Which regions of Mexico do you cover?</summary>
+        <p>Our network spans Guadalajara, Mexico City, León/Bajío and Monterrey, plus surrounding corridors. We match the region to the process and the logistics route, not to convenience.</p>
+      </details>
+      <details>
+        <summary>What if a supplier underperforms after we start?</summary>
+        <p>Ongoing management includes quarterly reviews and escalation. If a plant stops performing, we run a corrective-action plan and, where necessary, re-source against your backup requirements.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="form-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Contact</div>
+      <h2>Request a scouting brief.</h2>
+      <p>Tell us what you need built. You will get a response from a named engineer within one business day, and a shortlist of realistic Mexican suppliers once the intake brief is complete.</p>
+    </div>
+    <div class="form-grid">
+      <div>
+        <ul class="contact-list">
+          <li>
+            <span class="k">Main Office</span>
+            Av. La Paz 2030A, Col. Americana, Guadalajara, Jalisco
+          </li>
+          <li>
+            <span class="k">Corporate Email</span>
+            <a href="mailto:ventas@cpvmicro.com">ventas@cpvmicro.com</a>
+          </li>
+          <li>
+            <span class="k">WhatsApp / GDL</span>
+            <a href="tel:+523336162912">+52 33 3616 2912</a>
+          </li>
+          <li>
+            <span class="k">Mexico City</span>
+            <a href="tel:+525552600598">55 5260 0598</a>
+          </li>
+          <li>
+            <span class="k">León</span>
+            <a href="tel:+524771521472">47 7152 1472</a>
+          </li>
+          <li>
+            <span class="k">Monterrey</span>
+            <a href="tel:+528147382092">81 4738 2092</a>
+          </li>
+        </ul>
+      </div>
+      <form action="mailto:ventas@cpvmicro.com" method="post" enctype="text/plain">
+        <div class="row2">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Jane Doe" required>
+          </div>
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" placeholder="Company name" required>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="email">Work Email</label>
+            <input id="email" name="email" type="email" placeholder="you@company.com" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="+1 555 000 0000">
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="process">Process Needed</label>
+            <select id="process" name="process">
+              <option>CNC Machining</option>
+              <option>Metal Fabrication</option>
+              <option>Injection Molding / Tooling</option>
+              <option>Sheet Metal Enclosures</option>
+              <option>Wire Harness / Electro-mechanical</option>
+              <option>Packaging &amp; Secondary Operations</option>
+              <option>Other / Multiple</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="volume">Annual Volume</label>
+            <input id="volume" name="volume" type="text" placeholder="e.g. 25,000 pcs / yr">
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Project Details</label>
+          <textarea id="message" name="message" placeholder="Part family, tolerances, target landed cost, timeline, current sourcing location..."></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Scouting Request</button>
+        <p class="fine">We reply within one business day. All submissions are covered by a mutual NDA on request.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="../../assets/images/logo-borderlink.png" alt="Borderlink logo">
+          <span>Borderlink</span>
+        </div>
+        <p>Nearshore supplier scouting, audit and contract manufacturing oversight in Mexico for US manufacturers.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#why">Why Mexico</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Av. La Paz 2030A, Col. Americana,<br>Guadalajara, Jalisco</li>
+          <li><a href="mailto:ventas@cpvmicro.com">ventas@cpvmicro.com</a></li>
+          <li><a href="tel:+523336162912">WhatsApp / GDL: +52 33 3616 2912</a></li>
+          <li><a href="tel:+525552600598">CDMX: 55 5260 0598</a></li>
+          <li><a href="tel:+524771521472">León: 47 7152 1472</a></li>
+          <li><a href="tel:+528147382092">Monterrey: 81 4738 2092</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2025 Borderlink. All rights reserved.</span>
+      <span>Av. La Paz 2030A, Col. Americana, Guadalajara, Jalisco</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
