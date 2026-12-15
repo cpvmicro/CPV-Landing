@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Borderlink — Nearshore Supplier Scouting &amp; Contract Manufacturing in Mexico</title>
+<meta name="description" content="Borderlink helps US manufacturers find and qualify reliable Mexican suppliers, with contract manufacturing oversight from Rio Grande Valley to Guadalajara.">
+<style>
+:root{
+--ink:#141416;--ink2:#3d3f44;--mute:#6b6e75;--line:#e2e3e6;--bg:#ffffff;--bg2:#f5f5f6;--bg3:#1c1d20;--acc:#2f3136;--acc2:#8a8d94;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;font-weight:700}
+h1{font-size:clamp(2rem,4.6vw,3.4rem)}
+h2{font-size:clamp(1.6rem,3vw,2.4rem)}
+h3{font-size:1.1rem}
+p{color:var(--ink2)}
+.btn{display:inline-block;padding:14px 26px;border-radius:4px;font-weight:600;font-size:.95rem;transition:.2s;border:1px solid transparent;cursor:pointer}
+.btn-p{background:var(--ink);color:#fff}
+.btn-p:hover{background:#000;transform:translateY(-1px)}
+.btn-s{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-s:hover{background:var(--ink);color:#fff}
+.btn-l{background:#fff;color:var(--ink)}
+.btn-l:hover{background:var(--line)}
+section{padding:88px 0}
+.eyebrow{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-weight:700;margin-bottom:14px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.logo img{height:34px;width:auto}
+.logo-txt{font-weight:800;font-size:1.15rem;letter-spacing:-.03em}
+.nav-links{display:flex;gap:30px;font-size:.92rem;font-weight:500;color:var(--ink2)}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{display:flex;align-items:center;gap:18px}
+.nav-cta .phone{font-size:.88rem;font-weight:600;color:var(--ink)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:1rem}
+/* hero */
+.hero{background:var(--bg3);color:#fff;padding:110px 0 96px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.07),transparent 55%)}
+.hero .wrap{position:relative;z-index:1;max-width:900px}
+.hero h1{color:#fff;margin-bottom:22px}
+.hero p{color:#c3c5ca;font-size:1.12rem;max-width:660px;margin-bottom:34px}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.badge{border:1px solid rgba(255,255,255,.18);border-radius:100px;padding:8px 16px;font-size:.8rem;color:#cfd1d6;letter-spacing:.02em}
+.hero .eyebrow{color:#8f9299}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px}
+/* logos strip */
+.strip{background:var(--bg2);padding:34px 0;border-bottom:1px solid var(--line)}
+.strip-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 52px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:600}
+/* pillars */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+.card{border:1px solid var(--line);border-radius:6px;padding:32px 28px;transition:.25s;background:#fff}
+.card:hover{border-color:var(--acc2);box-shadow:0 12px 28px rgba(20,20,22,.07);transform:translateY(-3px)}
+.card .num{font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--acc2);display:block;margin-bottom:16px}
+.card h3{margin-bottom:12px}
+.card p{font-size:.94rem}
+/* two col */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.check{list-style:none;margin-top:26px;display:grid;gap:14px}
+.check li{position:relative;padding-left:32px;font-size:.97rem;color:var(--ink2)}
+.check li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--ink);}
+.check li::after{content:"";position:absolute;left:5px;top:10px;width:6px;height:3px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg)}
+.stat-box{background:var(--bg2);border-radius:6px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.stat b{display:block;font-size:2.2rem;letter-spacing:-.03em;color:var(--ink);line-height:1}
+.stat span{font-size:.82rem;color:var(--mute);display:block;margin-top:8px}
+/* process */
+.process{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:52px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:6px;padding:30px 24px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--acc2);display:block;margin-bottom:16px}
+.step h3{font-size:1rem;margin-bottom:10px}
+.step p{font-size:.9rem}
+/* sectors */
+.sectors{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.sector{border:1px solid var(--line);padding:11px 20px;border-radius:100px;font-size:.9rem;font-weight:500;color:var(--ink2);background:#fff}
+/* quote */
+.quote{background:var(--ink);color:#fff;border-radius:8px;padding:56px;text-align:center;margin-top:0}
+.quote p{color:#fff;font-size:clamp(1.15rem,2.2vw,1.5rem);font-weight:500;line-height:1.4;max-width:760px;margin:0 auto;letter-spacing:-.01em}
+.quote cite{display:block;margin-top:24px;font-style:normal;font-size:.86rem;color:#9a9da3;letter-spacing:.04em}
+/* form */
+.contact{background:var(--bg2);border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.info-list{list-style:none;margin-top:32px;display:grid;gap:22px}
+.info-list li b{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
+.info-list li a,.info-list li span{font-size:1rem;font-weight:600;color:var(--ink)}
+.info-list li a:hover{text-decoration:underline}
+form{background:#fff;border:1px solid var(--line);border-radius:8px;padding:36px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.f-group{margin-bottom:18px}
+label{display:block;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:7px}
+input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:4px;font-family:inherit;font-size:.95rem;color:var(--ink);background:#fff}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--ink)}
+textarea{resize:vertical;min-height:110px}
+form .btn{width:100%;margin-top:6px}
+.form-note{font-size:.78rem;color:var(--mute);margin-top:14px;text-align:center}
+/* footer */
+footer{background:var(--bg3);color:#a8abb1;padding:64px 0 32px;font-size:.9rem}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
+footer .logo-txt{color:#fff;font-size:1.2rem}
+footer h4{color:#fff;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
+footer ul{list-style:none;display:grid;gap:11px}
+footer a:hover{color:#fff}
+.f-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding-top:26px;font-size:.8rem;color:#7d8086}
+.f-brandline{margin-top:14px;color:#8a8d94;font-size:.85rem;max-width:320px}
+@media(max-width:900px){
+.nav-links{display:none}
+.burger{display:block}
+.nav-cta .phone{display:none}
+.grid3,.steps,.two,.contact-grid,.f-grid{grid-template-columns:1fr}
+.two,.contact-grid,.f-grid{gap:40px}
+section{padding:64px 0}
+.hero{padding:76px 0}
+.f-row{grid-template-columns:1fr}
+.quote{padding:40px 24px}
+.stat-box{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<img src="hero.jpg" alt="Imagen de campaña" style="width:100%;height:auto;display:block;">
+
+<header>
+<div class="wrap nav">
+<a href="https://www.borderlink.biz" class="logo"><img src="../../assets/images/logo-borderlink.png" alt="Borderlink"></a>
+<nav class="nav-links">
+<a href="#capabilities">Capabilities</a>
+<a href="#process">Process</a>
+<a href="#sectors">Sectors</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="nav-cta">
+<a href="tel:+12104353700" class="phone">+1 210 435 3700</a>
+<a href="#contact" class="btn btn-p">Request a Scouting Call</a>
+<button class="burger" aria-label="Menu">☰</button>
+</div>
+</div>
+</header>
+
+<section class="hero">
+<div class="wrap">
+<p class="eyebrow">Nearshore sourcing · Mexico</p>
+<h1>Reliable Mexican suppliers. Contract manufacturing you can actually trust.</h1>
+<p>Borderlink scouts, qualifies and manages suppliers across Mexico for US manufacturers — closing the gap between a promising quote and a production line that ships on time, at the quality you specified.</p>
+<div class="hero-btns">
+<a href="#contact" class="btn btn-l">Start Supplier Scouting</a>
+<a href="#process" class="btn btn-s" style="border-color:rgba(255,255,255,.4);color:#fff">See How It Works</a>
+</div>
+<div class="hero-badges">
+<span class="badge">Rio Grande Valley, USA</span>
+<span class="badge">Guadalajara, Jalisco, Mexico</span>
+<span class="badge">Bilingual engineering oversight</span>
+<span class="badge">Audit · RFQ · Production follow-through</span>
+</div>
+</div>
+</section>
+
+<div class="strip">
+<div class="wrap strip-in">
+<span>Metal fabrication</span>
+<span>Injection molding</span>
+<span>Wire harnesses</span>
+<span>Machining</span>
+<span>Packaging</span>
+<span>Electronics assembly</span>
+</div>
+</div>
+
+<section id="capabilities">
+<div class="wrap">
+<p class="eyebrow">What we do</p>
+<h2>Three jobs we do better than a blind search.</h2>
+<p style="max-width:640px;margin-top:18px">Most companies lose months qualifying the wrong Mexican supplier. Borderlink shortens that curve with on-the-ground scouting, structured evaluation and continuous production oversight.</p>
+<div class="grid3">
+<div class="card">
+<span class="num">01 — Scouting</span>
+<h3>Supplier identification &amp; vetting</h3>
+<p>We map the real capacity landscape in Mexico, filter by process, volume, certifications and financial stability, then deliver a shortlist you can visit with confidence.</p>
+</div>
+<div class="card">
+<span class="num">02 — Qualification</span>
+<h3>Audits, sampling &amp; RFQ management</h3>
+<p>Bilingual engineers run capability audits, manage RFQs and drive first-article sampling until parts match your drawing — not the supplier's interpretation of it.</p>
+</div>
+<div class="card">
+<span class="num">03 — Oversight</span>
+<h3>Contract manufacturing management</h3>
+<p>We stay on site after the PO is issued: scheduling, quality gates, escalation and weekly reporting, so your Mexican supply chain behaves like a domestic one.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap two">
+<div>
+<p class="eyebrow">Why Borderlink</p>
+<h2>Nearshore is only a win if someone is watching.</h2>
+<p style="margin-top:18px">The savings are real. So are the risks: hidden subcontracting, drifting tolerances, missed containers. Our teams sit on both sides of the border and treat your production schedule as their own.</p>
+<ul class="check">
+<li>Dedicated US account lead and Mexico-based engineering support</li>
+<li>Independent supplier qualification — we don't take hidden commissions from plants</li>
+<li>Visit-verified facilities, documented capacity and lead-time benchmarks</li>
+<li>Escalation paths and weekly status reporting throughout production</li>
+<li>Support for customs coordination, packaging standards and launch readiness</li>
+</ul>
+</div>
+<div class="stat-box">
+<div class="stat"><b>9+</b><span>Years operating across the US–Mexico manufacturing corridor</span></div>
+<div class="stat"><b>200+</b><span>Suppliers screened and evaluated on the ground</span></div>
+<div class="stat"><b>2</b><span>Offices — Rio Grande Valley &amp; Guadalajara</span></div>
+<div class="stat"><b>1</b><span>Point of contact for scouting through shipment</span></div>
+</div>
+</div>
+</section>
+
+<section id="process" class="process">
+<div class="wrap">
+<p class="eyebrow">The Borderlink process</p>
+<h2>From brief to purchase order in four disciplined steps.</h2>
+<div class="steps">
+<div class="step">
+<h3>Discovery brief</h3>
+<p>We define part families, volumes, tolerances, certifications and delivery expectations on a scoping call.</p>
+</div>
+<div class="step">
+<h3>Market scouting</h3>
+<p>We identify and screen candidate plants against capacity, quality systems and commercial fit.</p>
+</div>
+<div class="step">
+<h3>Audit &amp; sampling</h3>
+<p>On-site evaluations, quotation analysis and first-article validation before any commitment is made.</p>
+</div>
+<div class="step">
+<h3>Production oversight</h3>
+<p>We manage the ramp: scheduling, quality gates, reporting and escalation for as long as the contract runs.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="sectors">
+<div class="wrap">
+<p class="eyebrow">Sectors served</p>
+<h2>Built for US manufacturers moving work south.</h2>
+<p style="max-width:620px;margin-top:18px">Borderlink supports mid-market and enterprise manufacturers seeking dependable, cost-effective Mexican capacity without adding risk to their line.</p>
+<div class="sectors">
+<span class="sector">Industrial equipment</span>
+<span class="sector">Automotive &amp; heavy truck</span>
+<span class="sector">Appliances &amp; consumer goods</span>
+<span class="sector">Aerospace &amp; defense supply chain</span>
+<span class="sector">Electronics &amp; electromechanical</span>
+<span class="sector">Medical &amp; packaging</span>
+<span class="sector">Furniture &amp; fixtures</span>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<div class="quote">
+<p>“We needed a Mexican fabricator that could hold our tolerances and actually answer the phone. Borderlink found them, audited them, and kept the ramp on schedule.”</p>
+<cite>— Director of Operations, US industrial manufacturer</cite>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap contact-grid">
+<div>
+<p class="eyebrow">Talk to us</p>
+<h2>Tell us what you need to build.</h2>
+<p style="margin-top:18px">Send a brief and we'll schedule a scoping call. You'll hear back within one business day from a US-based account lead.</p>
+<ul class="info-list">
+<li><b>Company</b><span>Borderlink — a Redchoice Group company</span></li>
+<li><b>Phone (USA)</b><a href="tel:+12104353700">+1 210 435 3700</a></li>
+<li><b>Email</b><a href="mailto:sales@borderlink.biz">sales@borderlink.biz</a></li>
+<li><b>Website</b><a href="https://www.borderlink.biz">www.borderlink.biz</a></li>
+<li><b>Offices</b><span>Rio Grande Valley, USA · Guadalajara, Jalisco, Mexico</span></li>
+</ul>
+</div>
+<form action="mailto:sales@borderlink.biz" method="post" enctype="text/plain">
+<div class="f-row">
+<div class="f-group">
+<label for="name">Name</label>
+<input id="name" name="name" type="text" placeholder="Your full name" required>
+</div>
+<div class="f-group">
+<label for="company">Company</label>
+<input id="company" name="company" type="text" placeholder="Company name" required>
+</div>
+</div>
+<div class="f-row">
+<div class="f-group">
+<label for="email">Email</label>
+<input id="email" name="email" type="email" placeholder="you@company.com" required>
+</div>
+<div class="f-group">
+<label for="phone">Phone</label>
+<input id="phone" name="phone" type="tel" placeholder="+1 ...">
+</div>
+</div>
+<div class="f-group">
+<label for="need">What do you need sourced or manufactured?</label>
+<textarea id="need" name="need" placeholder="Part family, volumes, processes, current supply situation…" required></textarea>
+</div>
+<div class="f-row">
+<div class="f-group">
+<label for="timeline">Timeline</label>
+<select id="timeline" name="timeline">
+<option>Under 3 months</option>
+<option>3–6 months</option>
+<option>6–12 months</option>
+<option>Exploring options</option>
+</select>
+</div>
+<div class="f-group">
+<label for="location">Manufacturing region</label>
+<select id="location" name="location">
+<option>Anywhere in Mexico</option>
+<option>Guadalajara / Jalisco</option>
+<option>Monterrey / Nuevo León</option>
+<option>Baja California / Tijuana</option>
+<option>Central Mexico (Bajío)</option>
+</select>
+</div>
+</div>
+<button type="submit" class="btn btn-p">Request Scoping Call</button>
+<p class="form-note">Or email us directly at sales@borderlink.biz · +1 210 435 3700</p>
+</form>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div class="f-grid">
+<div>
+<span class="logo-txt">Borderlink</span>
+<p class="f-brandline">Nearshore supplier scouting and contract manufacturing oversight in Mexico for US manufacturers. A Redchoice Group company.</p>
+</div>
+<div>
+<h4>Company</h4>
+<ul>
+<li><a href="#capabilities">Capabilities</a></li>
+<li><a href="#process">Process</a></li>
+<li><a href="#sectors">Sectors</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4>Contact</h4>
+<ul>
+<li><a href="https://www.borderlink.biz">www.borderlink.biz</a></li>
+<li><a href="tel:+12104353700">+1 210 435 3700</a></li>
+<li><a href="mailto:sales@borderlink.biz">sales@borderlink.biz</a></li>
+<li>Rio Grande Valley, USA</li>
+<li>Guadalajara, Jalisco, Mexico</li>
+</ul>
+</div>
+</div>
+<div class="f-bottom">
+<span>© 2025 Borderlink — a Redchoice Group company. All rights reserved.</span>
+<span>Nearshore scouting · Mexico · US manufacturers</span>
+</div>
+</div>
+</footer>
+
+</body>
+</html>
