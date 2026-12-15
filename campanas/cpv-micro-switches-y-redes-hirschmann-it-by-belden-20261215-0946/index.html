@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPV Micro | Switches y Redes Hirschmann IT by Belden para Infraestructura de Misión Crítica</title>
+<meta name="description" content="Distribuidor autorizado de switches y redes industriales Hirschmann IT by Belden. Soluciones de infraestructura corporativa de misión crítica en México. Cotiza con CPV Micro.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#163666;--navy-dark:#0e2445;--gray:#6b7280;--light:#f4f6f9;--dark:#0a0f18;--white:#fff;--accent:#1f4e8c}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1a1f2b;line-height:1.6;background:var(--white)}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:100;background:var(--navy);box-shadow:0 2px 14px rgba(0,0,0,.22)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo img{height:44px;width:auto}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{color:#dbe4f0;font-size:14.5px;font-weight:500;transition:.2s}
+nav a:hover{color:#fff;border-bottom:2px solid #fff;padding-bottom:4px}
+.nav-cta{background:var(--white);color:var(--navy)!important;padding:10px 20px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-cta:hover{background:#e6edf7;border:none}
+.burger{display:none;color:#fff;font-size:26px;background:none;border:0;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-dark) 55%,#05090f 100%);color:#fff;padding:86px 0 78px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(31,78,140,.55),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative;z-index:2}
+.tag{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#cfe0f5;font-size:12.5px;letter-spacing:1.4px;text-transform:uppercase;padding:7px 15px;border-radius:30px;margin-bottom:22px;font-weight:600}
+.hero h1{font-size:44px;line-height:1.15;font-weight:800;margin-bottom:20px;letter-spacing:-.5px}
+.hero h1 span{color:#7fb3f0}
+.hero p{font-size:17.5px;color:#c3d2e5;margin-bottom:30px;max-width:560px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 30px;border-radius:7px;font-weight:700;font-size:15px;transition:.25s;border:2px solid transparent;cursor:pointer}
+.btn-primary{background:var(--white);color:var(--navy)}
+.btn-primary:hover{background:#e6edf7;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:30px;backdrop-filter:blur(6px)}
+.hero-card h3{font-size:15px;text-transform:uppercase;letter-spacing:1px;color:#7fb3f0;margin-bottom:18px}
+.hero-card ul{list-style:none;display:grid;gap:13px}
+.hero-card li{font-size:14.5px;color:#d8e3f0;padding-left:26px;position:relative}
+.hero-card li::before{content:"◆";position:absolute;left:0;color:#7fb3f0;font-size:11px;top:4px}
+.metrics{background:var(--light);border-bottom:1px solid #e2e8f0;padding:34px 0}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.metrics h3{font-size:32px;color:var(--navy);font-weight:800}
+.metrics p{font-size:13.5px;color:var(--gray);font-weight:500}
+section{padding:82px 0}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 52px}
+.sec-head .k{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:1.8px;text-transform:uppercase}
+.sec-head h2{font-size:34px;color:var(--navy-dark);margin:12px 0 14px;letter-spacing:-.4px}
+.sec-head p{color:var(--gray);font-size:16.5px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:30px;transition:.25s}
+.card:hover{box-shadow:0 14px 34px rgba(22,54,102,.12);transform:translateY(-4px);border-color:#c6d5e8}
+.icon{width:52px;height:52px;border-radius:10px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;margin-bottom:18px}
+.card h3{font-size:18.5px;color:var(--navy-dark);margin-bottom:10px}
+.card p{font-size:14.5px;color:var(--gray)}
+.sect-dark{background:var(--dark);color:#fff}
+.sect-dark .sec-head h2{color:#fff}
+.sect-dark .sec-head p{color:#9fb0c6}
+.sect-dark .card{background:#131c2b;border-color:#22304a}
+.sect-dark .card h3{color:#fff}
+.sect-dark .card p{color:#9fb0c6}
+.sect-dark .icon{background:var(--accent)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.split h2{font-size:32px;color:var(--navy-dark);margin-bottom:18px}
+.split p{color:var(--gray);margin-bottom:16px;font-size:16px}
+.checks{list-style:none;display:grid;gap:12px;margin-top:22px}
+.checks li{padding-left:32px;position:relative;font-size:15px;color:#2b3648;font-weight:500}
+.checks li::before{content:"✓";position:absolute;left:0;top:-2px;width:22px;height:22px;background:var(--navy);color:#fff;border-radius:50%;font-size:12px;display:flex;align-items:center;justify-content:center;font-weight:700}
+.panel{background:linear-gradient(150deg,var(--navy),var(--navy-dark));border-radius:14px;padding:38px;color:#fff}
+.panel h3{font-size:20px;margin-bottom:20px}
+.panel .row{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:14.5px}
+.panel .row:last-child{border-bottom:0}
+.panel .row span:last-child{color:#7fb3f0;font-weight:700}
+.sect-light{background:var(--light)}
+.quote{background:#fff;border-left:4px solid var(--navy);padding:26px 28px;border-radius:0 10px 10px 0;margin-bottom:20px}
+.quote p{font-size:15.5px;color:#2b3648;font-style:italic;margin-bottom:12px}
+.quote cite{font-size:13.5px;color:var(--gray);font-weight:600;font-style:normal}
+.contact{background:var(--navy-dark);color:#fff}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#a8bdd6}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.form-box{background:#fff;border-radius:14px;padding:34px}
+.form-box h3{color:var(--navy-dark);font-size:20px;margin-bottom:8px}
+.form-box p{color:var(--gray);font-size:14px;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13px;font-weight:600;color:#39465c;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid #cfd8e4;border-radius:7px;font-size:14.5px;font-family:inherit;background:#fbfcfe}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--navy);background:#fff}
+.form-box button{width:100%;background:var(--navy);color:#fff;border:0;padding:15px;border-radius:7px;font-size:15.5px;font-weight:700;cursor:pointer;margin-top:6px;transition:.2s}
+.form-box button:hover{background:var(--accent)}
+.info-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:24px;margin-bottom:16px}
+.info-card h4{font-size:14px;text-transform:uppercase;letter-spacing:1.2px;color:#7fb3f0;margin-bottom:8px}
+.info-card p{font-size:15px;color:#d8e3f0}
+.info-card a{color:#fff;font-weight:600}
+footer{background:#050a12;color:#8fa2ba;padding:58px 0 26px;font-size:14px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px;margin-bottom:40px}
+footer h4{color:#fff;font-size:15px;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:9px}
+footer a:hover{color:#fff}
+.foot-logo{height:40px;margin-bottom:14px;filter:brightness(0) invert(1)}
+.copy{border-top:1px solid #16222f;padding-top:22px;text-align:center;font-size:13px;color:#5d7085}
+@media(max-width:940px){
+.hero-grid,.split,.contact-grid{grid-template-columns:1fr}
+.cards{grid-template-columns:1fr 1fr}
+.metrics-grid{grid-template-columns:1fr 1fr;gap:18px}
+.foot-grid{grid-template-columns:1fr 1fr}
+nav ul{display:none}
+nav.open ul{display:flex;position:absolute;top:74px;left:0;right:0;background:var(--navy);flex-direction:column;padding:18px 22px;gap:14px;box-shadow:0 10px 20px rgba(0,0,0,.3)}
+.burger{display:block}
+.hero h1{font-size:34px}
+}
+@media(max-width:600px){
+.cards{grid-template-columns:1fr}
+.sec-head h2,.split h2{font-size:27px}
+.hero h1{font-size:29px}
+.foot-grid{grid-template-columns:1fr}
+.metrics-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<img src="hero.jpg" alt="Imagen de campaña" style="width:100%;height:auto;display:block;">
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="https://www.cpvmicro.com" target="_blank" rel="noopener">
+      <img src="../../assets/images/logo-cpv.png" alt="CPV Micro Industrial">
+    </a>
+    <nav id="nav">
+      <ul>
+        <li><a href="#soluciones">Soluciones</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#mision">Misión Crítica</a></li>
+        <li><a href="#confianza">Por qué CPV</a></li>
+        <li><a class="nav-cta" href="#contacto">Cotiza ahora</a></li>
+      </ul>
+    </nav>
+    <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">&#9776;</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">Hirschmann IT by Belden · Distribuidor en México</span>
+      <h1>Redes <span>inquebrantables</span> para infraestructura de misión crítica</h1>
+      <p>Diseñamos, suministramos e implementamos switches y soluciones de red industrial Hirschmann IT by Belden para empresas que no pueden permitirse una sola caída. Alta disponibilidad, ciberseguridad y soporte especializado de CPV Micro.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="#contacto">Solicitar cotización</a>
+        <a class="btn btn-ghost" href="#productos">Ver portafolio</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Beneficios inmediatos</h3>
+      <ul>
+        <li>Redundancia total con protocolos RSTP, MRP y DLR</li>
+        <li>Convergencia en milisegundos, sin pérdida de datos</li>
+        <li>Switches administrables con seguridad de nivel industrial</li>
+        <li>Acompañamiento técnico pre y post venta</li>
+        <li>Stock y tiempos de entrega ágiles en México</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="metrics">
+  <div class="wrap metrics-grid">
+    <div><h3>99.99%</h3><p>Disponibilidad de red</p></div>
+    <div><h3>+20 años</h3><p>De experiencia industrial</p></div>
+    <div><h3>24/7</h3><p>Soporte técnico especializado</p></div>
+    <div><h3>100%</h3><p>Producto original Belden</p></div>
+  </div>
+</div>
+
+<section id="soluciones">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="k">Soluciones</span>
+      <h2>Infraestructura de red diseñada para no fallar</h2>
+      <p>Cada capa de tu red corporativa e industrial respaldada por tecnología Hirschmann IT by Belden y la ingeniería de CPV Micro.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">N</div>
+        <h3>Redes Industriales</h3>
+        <p>Switches DIN-rail para plantas, fábricas y campo. Resistencia a temperaturas extremas, vibración y ambientes hostiles con certificaciones industriales.</p>
+      </div>
+      <div class="card">
+        <div class="icon">S</div>
+        <h3>Switches Administrables</h3>
+        <p>Gestión centralizada, VLAN, QoS y diagnóstico avanzado para dar visibilidad total y control del tráfico en toda tu infraestructura.</p>
+      </div>
+      <div class="card">
+        <div class="icon">♻</div>
+        <h3>Alta Disponibilidad</h3>
+        <p>Topologías redundantes en anillo y malla. Recuperación en milisegundos ante cualquier falla: tu operación nunca se detiene.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔒</div>
+        <h3>Ciberseguridad OT</h3>
+        <p>Segmentación, control de acceso y endurecimiento de red conforme a buenas prácticas. Protege tus activos industriales críticos.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⚡</div>
+        <h3>PoE Industrial</h3>
+        <p>Alimentación de cámaras, sensores y dispositivos por el mismo cable de red con presupuestos PoE robustos y confiables.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🛠</div>
+        <h3>Ingeniería y Soporte</h3>
+        <p>Dimensionamiento, configuración, puesta en marcha y soporte continuo por ingenieros certificados en México.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="productos" class="sect-dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="k">Portafolio</span>
+      <h2>Hirschmann IT by Belden</h2>
+      <p>Equipos de red robustos, probados en campo y disponibles con entrega ágil desde CPV Micro.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">01</div>
+        <h3>Switches Gestionados</h3>
+        <p>Líneas administrables de 5 a 28 puertos, con opciones Gigabit, SFP y funcionalidades L2/L3 para redes exigentes.</p>
+      </div>
+      <div class="card">
+        <div class="icon">02</div>
+        <h3>Switches No Gestionados</h3>
+        <p>Solución plug-and-play confiable y económica para ampliar redes simples sin configuración.</p>
+      </div>
+      <div class="card">
+        <div class="icon">03</div>
+        <h3>Switches PoE / PoE+</h3>
+        <p>Alimentación Power over Ethernet para CCTV industrial, Wi-Fi corporativo y sistemas de seguridad.</p>
+      </div>
+      <div class="card">
+        <div class="icon">04</div>
+        <h3>Módulos SFP y Fibra</h3>
+        <p>Transceptores y enlaces de fibra óptica para distancias largas y alta inmunidad a interferencias.</p>
+      </div>
+      <div class="card">
+        <div class="icon">05</div>
+        <h3>Routers y Firewalls</h3>
+        <p>Equipos de borde seguros para conectar redes OT/IT con protección perimetral y segmentación.</p>
+      </div>
+      <div class="card">
+        <div class="icon">06</div>
+        <h3>Accesorios y Repuestos</h3>
+        <p>Cables, soportes, fuentes y refacciones originales para mantener tu red operando al 100%.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mision">
+  <div class="wrap split">
+    <div>
+      <span class="k" style="color:var(--accent);font-weight:700;font-size:13px;letter-spacing:1.8px;text-transform:uppercase">Misión Crítica</span>
+      <h2>Cuando la red se cae, la operación se detiene</h2>
+      <p>En plantas, corporativos, transporte, energía y hospitales, cada segundo sin conectividad se traduce en pérdidas. Por eso diseñamos redes que resisten fallas, ataques y ambientes extremos.</p>
+      <p>Hirschmann IT by Belden combina más de décadas de ingeniería alemana con la experiencia en campo de Belden, entregando una plataforma abierta, segura y totalmente escalable.</p>
+      <ul class="checks">
+        <li>Arquitecturas redundantes sin puntos únicos de falla</li>
+        <li>Continuidad operativa garantizada ante eventos críticos</li>
+        <li>Compatibilidad con protocolos industriales y corporativos</li>
+        <li>Escalabilidad desde una celda hasta toda la planta</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Capacidades clave de la plataforma</h3>
+      <div class="row"><span>Redundancia de anillo</span><span>MRP / RSTP / DLR</span></div>
+      <div class="row"><span>Tiempo de convergencia</span><span>&lt; 200 ms</span></div>
+      <div class="row"><span>Gestión de red</span><span>Web / SNMP / CLI</span></div>
+      <div class="row"><span>Rango de temperatura</span><span>-40 °C a +75 °C</span></div>
+      <div class="row"><span>Ciberseguridad</span><span>IEEE 802.1X / RADIUS</span></div>
+      <div class="row"><span>Soporte técnico CPV</span><span>Local en México</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="confianza" class="sect-light">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="k">Confianza</span>
+      <h2>Por qué elegir a CPV Micro</h2>
+      <p>Más que un proveedor: un socio de ingeniería comprometido con la continuidad de tu operación.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">★</div>
+        <h3>Distribución autorizada</h3>
+        <p>Producto original Hirschmann IT by Belden con garantía, trazabilidad y respaldo de fábrica.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⚙</div>
+        <h3>Ingeniería a la medida</h3>
+        <p>Analizamos tu red y proponemos la arquitectura óptima según criticidad, presupuesto y crecimiento futuro.</p>
+      </div>
+      <div class="card">
+        <div class="icon">☎</div>
+        <h3>Soporte en todo México</h3>
+        <p>Presencia en Guadalajara, CDMX, León y Monterrey con atención directa y tiempos de respuesta comprometidos.</p>
+      </div>
+    </div>
+    <div style="margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:22px">
+      <div class="quote">
+        <p>"El acompañamiento técnico de CPV Micro fue clave para migrar nuestra red de planta sin detener la producción un solo minuto."</p>
+        <cite>— Jefe de Automatización, sector manufactura</cite>
+      </div>
+      <div class="quote">
+        <p>"La fiabilidad de los switches Hirschmann nos dio la tranquilidad de operar un datacenter industrial con cero incidentes críticos."</p>
+        <cite>— Gerente de TI, sector energía</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="k" style="color:#7fb3f0">Contacto</span>
+      <h2>Cotiza tu proyecto de red hoy mismo</h2>
+      <p>Cuéntanos qué necesita tu infraestructura y un ingeniero de CPV Micro te contactará con una propuesta a la medida.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="form-box">
+        <h3>Solicita una cotización</h3>
+        <p>Respuesta en menos de 24 horas hábiles.</p>
+        <form action="mailto:ventas@cpvmicro.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="nombre">Nombre completo*</label>
+            <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre">
+          </div>
+          <div class="field">
+            <label for="empresa">Empresa*</label>
+            <input id="empresa" name="empresa" type="text" required placeholder="Nombre de tu empresa">
+          </div>
+          <div class="field">
+            <label for="correo">Correo corporativo*</label>
+            <input id="correo" name="correo" type="email" required placeholder="nombre@empresa.com">
+          </div>
+          <div class="field">
+            <label for="telefono">Teléfono / WhatsApp</label>
+            <input id="telefono" name="telefono" type="tel" placeholder="55 0000 0000">
+          </div>
+          <div class="field">
+            <label for="interes">¿Qué te interesa?</label>
+            <select id="interes" name="interes">
+              <option>Switches administrables</option>
+              <option>Switches industriales DIN-rail</option>
+              <option>Switches PoE / PoE+</option>
+              <option>Fibra óptica y módulos SFP</option>
+              <option>Redundancia y alta disponibilidad</option>
+              <option>Asesoría y diseño de red</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="3" placeholder="Describe brevemente tu proyecto"></textarea>
+          </div>
+          <button type="submit">Enviar solicitud</button>
+        </form>
+      </div>
+      <div>
+        <div class="info-card">
+          <h4>Oficina Principal</h4>
+          <p>Av. La Paz 2030A, Col. Americana,<br>Guadalajara, Jalisco</p>
+        </div>
+        <div class="info-card">
+          <h4>Correo corporativo</h4>
+          <p><a href="mailto:ventas@cpvmicro.com">ventas@cpvmicro.com</a></p>
+        </div>
+        <div class="info-card">
+          <h4>Sitio web</h4>
+          <p><a href="https://www.cpvmicro.com" target="_blank" rel="noopener">www.cpvmicro.com</a></p>
+        </div>
+        <div class="info-card">
+          <h4>WhatsApp / Guadalajara</h4>
+          <p><a href="https://wa.me/523336162912" target="_blank" rel="noopener">+52 33 3616 2912</a></p>
+        </div>
+        <div class="info-card">
+          <h4>Teléfonos México</h4>
+          <p>CDMX: <a href="tel:5552600598">55 5260 0598</a><br>
+          León: <a href="tel:4771521472">47 7152 1472</a><br>
+          Monterrey: <a href="tel:8147382092">81 4738 2092</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="foot-logo" src="../../assets/images/logo-cpv.png" alt="CPV Micro Industrial">
+        <p>CPV Micro Industrial. Distribuidor especializado en tecnología de redes industriales y soluciones de misión crítica para México.</p>
+      </div>
+      <div>
+        <h4>Soluciones</h4>
+        <ul>
+          <li><a href="#soluciones">Redes industriales</a></li>
+          <li><a href="#productos">Switches administrables</a></li>
+          <li><a href="#mision">Alta disponibilidad</a></li>
+          <li><a href="#soluciones">Ciberseguridad OT</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="https://www.cpvmicro.com" target="_blank" rel="noopener">Sitio web</a></li>
+          <li><a href="#confianza">Por qué CPV</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>Av. La Paz 2030A, Col. Americana, Guadalajara, Jalisco</li>
+          <li><a href="mailto:ventas@cpvmicro.com">ventas@cpvmicro.com</a></li>
+          <li><a href="https://wa.me/523336162912" target="_blank" rel="noopener">WhatsApp / GDL: +52 33 3616 2912</a></li>
+          <li>CDMX: <a href="tel:5552600598">55 5260 0598</a></li>
+          <li>León: <a href="tel:4771521472">47 7152 1472</a></li>
+          <li>Monterrey: <a href="tel:8147382092">81 4738 2092</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2025 CPV Micro Industrial. Todos los derechos reservados. | www.cpvmicro.com | Hirschmann IT by Belden.</div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('#nav a').forEach(function(a){
+  a.addEventListener('click',function(){
+    document.getElementById('nav').classList.remove('open');
+  });
+});
+</script>
+</body>
+</html>
