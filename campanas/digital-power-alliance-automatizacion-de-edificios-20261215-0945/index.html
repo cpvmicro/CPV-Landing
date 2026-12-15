@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Power Alliance | Automatización de Edificios Inteligentes — HVAC, Iluminación y Gestión Energética IoT</title>
+<meta name="description" content="Digital Power Alliance: automatización de edificios inteligentes con HVAC, iluminación y gestión energética IoT. Ahora con CPV Micro Industrial.">
+<style>
+:root{
+  --gris900:#16181a;
+  --gris800:#22262a;
+  --gris700:#343a40;
+  --gris600:#575e66;
+  --gris400:#9aa1a9;
+  --gris200:#e3e6e9;
+  --gris100:#f3f5f6;
+  --blanco:#ffffff;
+  --acento:#0f6b5c;
+  --acento-cl:#0b5749;
+  --radio:8px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--gris700);background:var(--blanco);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--acento);text-decoration:none}
+a:hover{text-decoration:underline}
+.contenedor{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{color:var(--gris900);line-height:1.2;font-weight:700}
+h2{font-size:2rem;letter-spacing:-.02em;margin-bottom:14px}
+h3{font-size:1.15rem;margin-bottom:8px}
+p{color:var(--gris600)}
+section{padding:76px 0}
+.etiqueta{display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--acento);background:rgba(15,107,92,.09);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.btn{display:inline-block;padding:14px 26px;border-radius:var(--radio);font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:.2s;text-align:center}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-p{background:var(--acento);color:#fff}
+.btn-p:hover{background:var(--acento-cl)}
+.btn-s{background:transparent;color:var(--gris900);border-color:var(--gris400)}
+.btn-s:hover{border-color:var(--gris900);background:var(--gris100)}
+.btn-b{background:var(--blanco);color:var(--gris900)}
+.btn-b:hover{background:var(--gris200)}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--gris200)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{height:40px;width:auto}
+.logo span{font-weight:800;font-size:.95rem;color:var(--gris900);letter-spacing:-.01em;line-height:1.1}
+.logo span small{display:block;font-weight:500;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gris400)}
+.menu{display:flex;gap:26px;list-style:none;align-items:center}
+.menu a{color:var(--gris700);font-size:.9rem;font-weight:600}
+.menu a:hover{color:var(--acento);text-decoration:none}
+.nav-cta{background:var(--acento);color:#fff;padding:11px 20px;border-radius:var(--radio);font-weight:700;font-size:.88rem}
+.nav-cta:hover{background:var(--acento-cl);text-decoration:none;color:#fff}
+@media(max-width:900px){.menu{display:none}}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--gris900) 0%,var(--gris800) 55%,#1c2b28 100%);color:#fff;position:relative;overflow:hidden;padding:96px 0 86px}
+.hero:before{content:"";position:absolute;right:-140px;top:-140px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(15,107,92,.45),transparent 68%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff;font-size:3.05rem;letter-spacing:-.03em;margin-bottom:20px}
+.hero h1 em{font-style:normal;color:#4fd1b5}
+.hero p{color:#c3c9cf;font-size:1.1rem;max-width:540px;margin-bottom:32px}
+.hero .btn-s{color:#fff;border-color:rgba(255,255,255,.4)}
+.hero .btn-s:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.hero-acciones{display:flex;gap:14px;flex-wrap:wrap}
+.hero-badges{display:flex;gap:28px;margin-top:44px;flex-wrap:wrap;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.hero-badges div strong{display:block;font-size:1.5rem;color:#fff;font-weight:800}
+.hero-badges div span{font-size:.78rem;color:#9aa1a9;letter-spacing:.06em;text-transform:uppercase}
+.panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:26px;backdrop-filter:blur(6px)}
+.panel h4{color:#fff;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px;font-weight:700}
+.metrica{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.metrica:last-child{border-bottom:0}
+.metrica span{color:#c3c9cf;font-size:.9rem}
+.metrica b{color:#4fd1b5;font-size:1.05rem;font-weight:800}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero h1{font-size:2.1rem}}
+
+/* SOLUCIONES */
+.sol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.tarjeta{background:var(--blanco);border:1px solid var(--gris200);border-radius:12px;padding:30px;transition:.25s}
+.tarjeta:hover{border-color:var(--acento);box-shadow:0 12px 34px rgba(22,24,26,.09);transform:translateY(-4px)}
+.icono{width:48px;height:48px;border-radius:10px;background:var(--gris900);color:#4fd1b5;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:800;margin-bottom:18px}
+.tarjeta p{font-size:.94rem}
+.li-check{list-style:none;margin-top:14px}
+.li-check li{font-size:.88rem;color:var(--gris600);padding-left:22px;position:relative;margin-bottom:7px}
+.li-check li:before{content:"✓";position:absolute;left:0;color:var(--acento);font-weight:800}
+@media(max-width:900px){.sol-grid{grid-template-columns:1fr}}
+
+/* BENEFICIOS */
+.beneficios{background:var(--gris100)}
+.ben-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:44px}
+.ben{background:#fff;border-radius:12px;padding:28px;border-top:4px solid var(--acento)}
+.ben strong{display:block;font-size:2.2rem;color:var(--gris900);font-weight:800;letter-spacing:-.03em}
+.ben span{display:block;font-size:.9rem;color:var(--gris600);margin-top:6px}
+@media(max-width:900px){.ben-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ben-grid{grid-template-columns:1fr}}
+
+/* PROCESO */
+.paso-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px}
+.paso{position:relative;padding-top:8px}
+.paso b{font-size:.8rem;color:var(--acento);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:10px}
+.paso h3{font-size:1.05rem}
+.paso p{font-size:.92rem}
+.paso:after{content:"";position:absolute;top:22px;right:-11px;width:22px;height:2px;background:var(--gris200)}
+.paso:last-child:after{display:none}
+@media(max-width:900px){.paso-grid{grid-template-columns:repeat(2,1fr)}.paso:after{display:none}}
+@media(max-width:560px){.paso-grid{grid-template-columns:1fr}}
+
+/* FORMULARIO */
+.contacto{background:var(--gris900);color:#fff}
+.contacto h2,.contacto h3{color:#fff}
+.contacto p{color:#b3bac1}
+.cont-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+form{background:#fff;border-radius:14px;padding:32px}
+.campo{margin-bottom:18px}
+.campo label{display:block;font-size:.8rem;font-weight:700;color:var(--gris700);margin-bottom:7px;letter-spacing:.03em}
+.campo input,.campo select,.campo textarea{width:100%;padding:12px 14px;border:1.5px solid var(--gris200);border-radius:var(--radio);font-size:.95rem;font-family:inherit;color:var(--gris900);background:var(--blanco)}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:none;border-color:var(--acento)}
+.campo textarea{resize:vertical;min-height:96px}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .btn{width:100%;margin-top:6px}
+.legal{font-size:.74rem;color:var(--gris400);margin-top:14px;line-height:1.5}
+.datos-contacto{margin-top:30px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.dato{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start}
+.dato b{color:#4fd1b5;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;min-width:118px;padding-top:3px}
+.dato span{color:#d8dde1;font-size:.93rem}
+@media(max-width:900px){.cont-grid{grid-template-columns:1fr}.fila{grid-template-columns:1fr}}
+
+/* FOOTER */
+footer{background:#0d0f10;color:#8d949b;padding:56px 0 28px;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.1)}
+footer h4{color:#fff;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
+footer a{color:#8d949b}
+footer a:hover{color:#4fd1b5;text-decoration:none}
+footer ul{list-style:none}
+footer li{margin-bottom:9px}
+.foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.foot-logo img{height:38px}
+.foot-logo span{color:#fff;font-weight:800;font-size:.92rem;line-height:1.15}
+.foot-logo span small{display:block;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:#6d747b;font-weight:500}
+.copyright{padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.78rem;color:#6d747b}
+@media(max-width:800px){.foot-grid{grid-template-columns:1fr;gap:30px}}
+</style>
+</head>
+<body>
+<img src="hero.jpg" alt="Imagen de campaña" style="width:100%;height:auto;display:block;">
+
+<header>
+  <div class="contenedor nav">
+    <a href="https://digitalpoweralliance.org" class="logo" aria-label="Digital Power Alliance">
+      <img src="../../assets/images/logo-dpa.jpg" alt="Logotipo Digital Power Alliance">
+      <span>Digital Power Alliance<small>Smart Building Automation</small></span>
+    </a>
+    <ul class="menu">
+      <li><a href="#soluciones">Soluciones</a></li>
+      <li><a href="#beneficios">Beneficios</a></li>
+      <li><a href="#proceso">Cómo funciona</a></li>
+      <li><a href="#contacto" class="nav-cta">Solicitar diagnóstico</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="contenedor hero-grid">
+    <div>
+      <span class="etiqueta" style="background:rgba(79,209,181,.14);color:#4fd1b5">Automatización de edificios inteligentes</span>
+      <h1>Tu edificio, <em>conectado</em>, eficiente y bajo control total</h1>
+      <p>Integramos HVAC, iluminación y gestión energética con IoT para reducir consumos, optimizar operación y dar visibilidad en tiempo real a cada espacio de tu organización.</p>
+      <div class="hero-acciones">
+        <a href="#contacto" class="btn btn-p">Solicitar diagnóstico gratuito</a>
+        <a href="#soluciones" class="btn btn-s">Ver soluciones</a>
+      </div>
+      <div class="hero-badges">
+        <div><strong>-32%</strong><span>Consumo energético</span></div>
+        <div><strong>24/7</strong><span>Monitoreo IoT</span></div>
+        <div><strong>+180</strong><span>Edificios gestionados</span></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h4>Panel de operación en vivo</h4>
+      <div class="metrica"><span>Demanda HVAC (kW)</span><b>142.8</b></div>
+      <div class="metrica"><span>Iluminación activa</span><b>68%</b></div>
+      <div class="metrica"><span>Ahorro acumulado del mes</span><b>31.4%</b></div>
+      <div class="metrica"><span>Sensores conectados</span><b>1,284</b></div>
+      <div class="metrica"><span>Alertas activas</span><b>0</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="soluciones">
+  <div class="contenedor">
+    <span class="etiqueta">Soluciones</span>
+    <h2>Un solo ecosistema para toda la infraestructura del edificio</h2>
+    <p style="max-width:660px">Diseñamos e integramos arquitecturas IoT que unifican los sistemas críticos del inmueble en una plataforma centralizada, escalable y segura para operaciones industriales y corporativas.</p>
+    <div class="sol-grid">
+      <article class="tarjeta">
+        <div class="icono">HV</div>
+        <h3>Automatización HVAC</h3>
+        <p>Control inteligente de climatización basado en ocupación, horarios y condiciones ambientales.</p>
+        <ul class="li-check">
+          <li>Control por zonas y demanda real</li>
+          <li>Programación horaria adaptable</li>
+          <li>Mantenimiento predictivo</li>
+        </ul>
+      </article>
+      <article class="tarjeta">
+        <div class="icono">IL</div>
+        <h3>Iluminación inteligente</h3>
+        <p>Iluminación LED con sensores de presencia, luz natural y escenas por área operativa.</p>
+        <ul class="li-check">
+          <li>Dimmerización automatizada</li>
+          <li>Ahorro energético comprobable</li>
+          <li>Integración con seguridad y accesos</li>
+        </ul>
+      </article>
+      <article class="tarjeta">
+        <div class="icono">IoT</div>
+        <h3>Gestión energética IoT</h3>
+        <p>Medición submétrica, tableros de consumo y analítica para decisiones basadas en datos.</p>
+        <ul class="li-check">
+          <li>Monitoreo en tiempo real</li>
+          <li>Reportes de sostenibilidad</li>
+          <li>Alertas de anomalías y picos</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="beneficios" class="beneficios">
+  <div class="contenedor">
+    <span class="etiqueta">Beneficios</span>
+    <h2>Resultados medibles desde el primer trimestre</h2>
+    <p style="max-width:660px">Nuestros proyectos se implementan por fases, sin detener la operación, con indicadores claros de retorno de inversión.</p>
+    <div class="ben-grid">
+      <div class="ben"><strong>-32%</strong><span>Reducción promedio de consumo energético en HVAC e iluminación.</span></div>
+      <div class="ben"><strong>-45%</strong><span>Menor tiempo de respuesta ante fallas y mantenimiento correctivo.</span></div>
+      <div class="ben"><strong>18 meses</strong><span>Retorno de inversión promedio en proyectos de automatización.</span></div>
+      <div class="ben"><strong>100%</strong><span>Visibilidad centralizada de todos los sistemas del edificio.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="proceso">
+  <div class="contenedor">
+    <span class="etiqueta">Cómo funciona</span>
+    <h2>Metodología en cuatro fases</h2>
+    <div class="paso-grid">
+      <div class="paso">
+        <b>Fase 01</b>
+        <h3>Diagnóstico</h3>
+        <p>Levantamiento de infraestructura, inventario de equipos y línea base de consumo energético.</p>
+      </div>
+      <div class="paso">
+        <b>Fase 02</b>
+        <h3>Diseño</h3>
+        <p>Arquitectura IoT, selección de sensores y controladores, y definición de escenarios de automatización.</p>
+      </div>
+      <div class="paso">
+        <b>Fase 03</b>
+        <h3>Implementación</h3>
+        <p>Instalación, integración de sistemas, pruebas de campo y puesta en marcha sin detener la operación.</p>
+      </div>
+      <div class="paso">
+        <b>Fase 04</b>
+        <h3>Optimización</h3>
+        <p>Monitoreo continuo, ajuste de algoritmos y reportes ejecutivos de desempeño y ahorro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contacto">
+  <div class="contenedor cont-grid">
+    <div>
+      <span class="etiqueta" style="background:rgba(79,209,181,.14);color:#4fd1b5">Contáctanos</span>
+      <h2>Agenda un diagnóstico sin costo para tu edificio</h2>
+      <p>Completa el formulario y un especialista de Digital Power Alliance te contactará en menos de 24 horas hábiles con una propuesta inicial de automatización y ahorro energético.</p>
+      <div class="datos-contacto">
+        <div class="dato"><b>Empresa</b><span>CPV Micro Industrial</span></div>
+        <div class="dato"><b>Sitio web</b><span><a href="https://www.cpvmicro.com" style="color:#4fd1b5">www.cpvmicro.com</a> · <a href="https://digitalpoweralliance.org" style="color:#4fd1b5">digitalpoweralliance.org</a></span></div>
+        <div class="dato"><b>Oficina principal</b><span>Av. La Paz 2030A, Col. Americana, Guadalajara, Jalisco</span></div>
+        <div class="dato"><b>Correo</b><span><a href="mailto:ventas@cpvmicro.com" style="color:#4fd1b5">ventas@cpvmicro.com</a></span></div>
+        <div class="dato"><b>WhatsApp / GDL</b><span><a href="tel:+523336162912" style="color:#4fd1b5">+52 33 3616 2912</a></span></div>
+        <div class="dato"><b>México (CDMX)</b><span><a href="tel:5552600598" style="color:#4fd1b5">55 5260 0598</a></span></div>
+        <div class="dato"><b>León</b><span><a href="tel:4771521472" style="color:#4fd1b5">47 7152 1472</a></span></div>
+        <div class="dato"><b>Monterrey</b><span><a href="tel:8147382092" style="color:#4fd1b5">81 4738 2092</a></span></div>
+      </div>
+    </div>
+    <form action="mailto:ventas@cpvmicro.com" method="post" enctype="text/plain" aria-label="Formulario de contacto">
+      <div class="fila">
+        <div class="campo">
+          <label for="nombre">Nombre completo *</label>
+          <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+        </div>
+        <div class="campo">
+          <label for="empresa">Empresa *</label>
+          <input type="text" id="empresa" name="empresa" required placeholder="Razón social">
+        </div>
+      </div>
+      <div class="fila">
+        <div class="campo">
+          <label for="correo">Correo corporativo *</label>
+          <input type="email" id="correo" name="correo" required placeholder="nombre@empresa.com">
+        </div>
+        <div class="campo">
+          <label for="telefono">Teléfono *</label>
+          <input type="tel" id="telefono" name="telefono" required placeholder="55 0000 0000">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="interes">Solución de interés</label>
+        <select id="interes" name="interes">
+          <option>Automatización HVAC</option>
+          <option>Iluminación inteligente</option>
+          <option>Gestión energética IoT</option>
+          <option>Ecosistema completo de edificio</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="mensaje">Cuéntanos sobre tu edificio o proyecto</label>
+        <textarea id="mensaje" name="mensaje" placeholder="Superficie, número de inmuebles, objetivos de ahorro..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-p">Enviar y solicitar diagnóstico</button>
+      <p class="legal">Al enviar este formulario aceptas ser contactado por el equipo comercial de CPV Micro Industrial / Digital Power Alliance. La información se utiliza únicamente para dar seguimiento a tu solicitud.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="contenedor">
+    <div class="foot-grid">
+      <div>
+        <a href="https://digitalpoweralliance.org" class="foot-logo">
+          <img src="../../assets/images/logo-dpa.jpg" alt="Logotipo Digital Power Alliance">
+          <span>Digital Power Alliance<small>Smart Building Automation</small></span>
+        </a>
+        <p style="color:#8d949b;max-width:360px">Automatización de edificios inteligentes: HVAC, iluminación y gestión energética IoT para operaciones industriales y corporativas.</p>
+      </div>
+      <div>
+        <h4>Soluciones</h4>
+        <ul>
+          <li><a href="#soluciones">Automatización HVAC</a></li>
+          <li><a href="#soluciones">Iluminación inteligente</a></li>
+          <li><a href="#soluciones">Gestión energética IoT</a></li>
+          <li><a href="#proceso">Metodología de implementación</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>CPV Micro Industrial</li>
+          <li><a href="https://www.cpvmicro.com">www.cpvmicro.com</a></li>
+          <li>Av. La Paz 2030A, Col. Americana,<br>Guadalajara, Jalisco</li>
+          <li><a href="mailto:ventas@cpvmicro.com">ventas@cpvmicro.com</a></li>
+          <li><a href="tel:+523336162912">WhatsApp / GDL: +52 33 3616 2912</a></li>
+          <li><a href="tel:5552600598">México (CDMX): 55 5260 0598</a></li>
+          <li><a href="tel:4771521472">León: 47 7152 1472</a></li>
+          <li><a href="tel:8147382092">Monterrey: 81 4738 2092</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2024 Digital Power Alliance. Todos los derechos reservados. Operado por CPV Micro Industrial.</span>
+      <span><a href="https://digitalpoweralliance.org">digitalpoweralliance.org</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
